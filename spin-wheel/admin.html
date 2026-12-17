@@ -1,0 +1,860 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#0A1221"
+    >
+
+    <meta
+        name="robots"
+        content="noindex, nofollow"
+    >
+
+    <title>UNCUT GEMS | Management Portal</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+    <script type="module" src="admin.js"></script>
+
+</head>
+
+<body>
+
+    <!-- ==========================================
+         ADMINISTRATOR LOGIN
+         ========================================== -->
+
+    <section id="login-screen" class="login-screen">
+
+        <header class="login-header">
+
+            <a href="index.html" class="brand">
+
+                <h1>💎 UNCUT GEMS</h1>
+
+                <span>Employee Rewards</span>
+
+            </a>
+
+            <a href="index.html" class="back-link">
+
+                ← Back to wheel
+
+            </a>
+
+        </header>
+
+
+        <main class="login-main">
+
+            <div class="login-card">
+
+
+                <!-- SECURITY EMBLEM -->
+
+                <div class="security-emblem">
+
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="32"
+                        height="32"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+
+                        <path
+                            d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"
+                        />
+
+                        <path d="m9 12 2 2 4-4"/>
+
+                    </svg>
+
+                </div>
+
+
+                <!-- LOGIN INTRODUCTION -->
+
+                <div class="login-intro">
+
+                    <span class="eyebrow">
+
+                        Private Management Portal
+
+                    </span>
+
+                    <h2>Welcome back.</h2>
+
+                    <p>
+
+                        Sign in to manage your employee
+                        rewards experience.
+
+                    </p>
+
+                </div>
+
+
+                <!-- LOGIN FORM -->
+
+                <form id="login-form">
+
+
+                    <!-- USERNAME -->
+
+                    <div class="form-group">
+
+                        <label for="username">
+
+                            Username
+
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <svg
+                                width="18"
+                                height="18"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.6"
+                                aria-hidden="true"
+                            >
+
+                                <circle cx="12" cy="8" r="4"/>
+
+                                <path
+                                    d="M4 21v-2a8 8 0 0 1 16 0v2"
+                                />
+
+                            </svg>
+
+                            <input
+                                type="text"
+                                id="username"
+                                name="username"
+                                placeholder="Enter your username"
+                                autocomplete="username"
+                                autocapitalize="none"
+                                spellcheck="false"
+                                minlength="3"
+                                maxlength="32"
+                                pattern="[A-Za-z0-9_\-]+"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PASSWORD -->
+
+                    <div class="form-group">
+
+                        <label for="password">
+
+                            Password
+
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <svg
+                                width="18"
+                                height="18"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.6"
+                                aria-hidden="true"
+                            >
+
+                                <rect
+                                    x="3"
+                                    y="11"
+                                    width="18"
+                                    height="11"
+                                    rx="2"
+                                />
+
+                                <path
+                                    d="M7 11V7a5 5 0 0 1 10 0v4"
+                                />
+
+                            </svg>
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="toggle-password"
+                                class="password-toggle"
+                                aria-label="Show password"
+                                aria-pressed="false"
+                            >
+
+                                <svg
+                                    width="18"
+                                    height="18"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.6"
+                                    aria-hidden="true"
+                                >
+
+                                    <path
+                                        d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"
+                                    />
+
+                                    <circle
+                                        cx="12"
+                                        cy="12"
+                                        r="3"
+                                    />
+
+                                </svg>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- AUTHENTICATION STATUS -->
+
+                    <p
+                        id="login-message"
+                        class="login-message"
+                        role="status"
+                        aria-live="polite"
+                        hidden
+                    ></p>
+
+
+                    <!-- SIGN IN -->
+
+                    <button
+                        id="login-button"
+                        class="primary-button"
+                        type="submit"
+                        disabled
+                    >
+
+                        <span>Sign in to dashboard</span>
+
+                        <span aria-hidden="true">→</span>
+
+                    </button>
+
+                    <noscript>
+
+                        JavaScript is required to sign in.
+
+                    </noscript>
+
+                </form>
+
+
+                <!-- SECURITY NOTICE -->
+
+                <div class="security-notice">
+
+                    <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        aria-hidden="true"
+                    >
+
+                        <path
+                            d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"
+                        />
+
+                        <path d="m9 12 2 2 4-4"/>
+
+                    </svg>
+
+                    <span>
+
+                        Authorized administrators only
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </main>
+
+
+        <footer class="login-footer">
+
+            UNCUT GEMS · MANAGEMENT PORTAL · V3.2
+
+        </footer>
+
+    </section>
+
+
+
+    <!-- ==========================================
+         PRIVATE MANAGEMENT DASHBOARD
+
+         Hidden until administrator authorization
+         has been verified by admin.js.
+         ========================================== -->
+
+    <section
+        id="dashboard-screen"
+        class="dashboard-screen"
+        hidden
+    >
+
+
+        <!-- DASHBOARD SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+
+                <h2>💎 UNCUT GEMS</h2>
+
+                <span class="eyebrow">
+
+                    Management Portal
+
+                </span>
+
+            </div>
+
+
+            <span class="navigation-label">
+
+                Workspace
+
+            </span>
+
+
+            <nav
+                class="dashboard-nav"
+                aria-label="Dashboard navigation"
+            >
+
+                <button
+                    type="button"
+                    class="nav-item active"
+                    data-view="overview"
+                    aria-current="page"
+                >
+
+                    <span aria-hidden="true">▦</span>
+
+                    Overview
+
+                </button>
+
+                <button
+                    type="button"
+                    class="nav-item"
+                    data-view="employees"
+                    disabled
+                >
+
+                    <span aria-hidden="true">♙</span>
+
+                    Employees
+
+                </button>
+
+                <button
+                    type="button"
+                    class="nav-item"
+                    data-view="rewards"
+                    disabled
+                >
+
+                    <span aria-hidden="true">◇</span>
+
+                    Rewards
+
+                </button>
+
+                <button
+                    type="button"
+                    class="nav-item"
+                    data-view="reports"
+                    disabled
+                >
+
+                    <span aria-hidden="true">▤</span>
+
+                    Reports
+
+                </button>
+
+            </nav>
+
+
+            <div class="sidebar-bottom">
+
+                <a
+                    href="index.html"
+                    class="nav-item"
+                >
+
+                    <span aria-hidden="true">↗</span>
+
+                    Employee Wheel
+
+                </a>
+
+                <button
+                    id="logout-button"
+                    type="button"
+                    class="nav-item logout-button"
+                >
+
+                    <span aria-hidden="true">↪</span>
+
+                    Sign Out
+
+                </button>
+
+                <div class="sidebar-version">
+
+                    Premium Edition v3.2
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- MAIN DASHBOARD WORKSPACE -->
+
+        <main class="dashboard-main">
+
+
+            <!-- DASHBOARD HEADER -->
+
+            <header class="dashboard-header">
+
+                <div>
+
+                    <span class="eyebrow">
+
+                        Rewards Intelligence
+
+                    </span>
+
+                    <h1>
+
+                        Management Overview
+
+                    </h1>
+
+                    <p>
+
+                        Monitor employee engagement and rewards.
+
+                    </p>
+
+                </div>
+
+
+                <!-- ADMINISTRATOR PROFILE -->
+
+                <div class="admin-profile">
+
+                    <div
+                        id="admin-avatar"
+                        class="admin-avatar"
+                        aria-hidden="true"
+                    ></div>
+
+                    <div class="admin-profile-details">
+
+                        <strong id="admin-name"></strong>
+
+                        <span>Administrator</span>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- WELCOME PANEL -->
+
+            <section class="welcome-banner">
+
+                <div>
+
+                    <span class="eyebrow">
+
+                        Employee Rewards Program
+
+                    </span>
+
+                    <h2 id="welcome-message">
+
+                        Welcome back.
+
+                    </h2>
+
+                    <p>
+
+                        Your employee rewards performance,
+                        all in one place.
+
+                    </p>
+
+                </div>
+
+                <div class="connection-status">
+
+                    <span
+                        id="connection-indicator"
+                        class="status-dot"
+                    ></span>
+
+                    <span id="connection-label">
+
+                        Connecting...
+
+                    </span>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- KEY PERFORMANCE INDICATORS -->
+
+            <section
+                class="stats-grid"
+                aria-label="Rewards statistics"
+            >
+
+                <article class="stat-card">
+
+                    <span class="stat-label">
+
+                        Total Spins
+
+                    </span>
+
+                    <strong
+                        id="total-spins"
+                        class="stat-value"
+                    >—</strong>
+
+                    <span class="stat-description">
+
+                        Recorded wheel spins
+
+                    </span>
+
+                </article>
+
+
+                <article class="stat-card">
+
+                    <span class="stat-label">
+
+                        Points Awarded
+
+                    </span>
+
+                    <strong
+                        id="total-points"
+                        class="stat-value"
+                    >—</strong>
+
+                    <span class="stat-description">
+
+                        Total reward points
+
+                    </span>
+
+                </article>
+
+
+                <article class="stat-card">
+
+                    <span class="stat-label">
+
+                        Gift Cards Awarded
+
+                    </span>
+
+                    <strong
+                        id="total-gift-cards"
+                        class="stat-value"
+                    >—</strong>
+
+                    <span class="stat-description">
+
+                        Total gift card value
+
+                    </span>
+
+                </article>
+
+
+                <article class="stat-card">
+
+                    <span class="stat-label">
+
+                        Unique Employee Names
+
+                    </span>
+
+                    <strong
+                        id="total-employees"
+                        class="stat-value"
+                    >—</strong>
+
+                    <span class="stat-description">
+
+                        Recorded participant names
+
+                    </span>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- ANALYTICS -->
+
+            <section class="analytics-grid">
+
+
+                <!-- ENGAGEMENT CHART -->
+
+                <article class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <h3>Employee Engagement</h3>
+
+                            <p>Recorded spin activity</p>
+
+                        </div>
+
+                    </div>
+
+                    <div
+                        id="engagement-chart"
+                        class="chart-container"
+                    >
+
+                        <p class="empty-state">
+
+                            Awaiting rewards data...
+
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- REWARD DISTRIBUTION -->
+
+                <article class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <h3>Reward Distribution</h3>
+
+                            <p>Breakdown of awarded rewards</p>
+
+                        </div>
+
+                    </div>
+
+                    <div
+                        id="reward-distribution"
+                        class="distribution-container"
+                    >
+
+                        <p class="empty-state">
+
+                            Awaiting rewards data...
+
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- RECENT REWARDS TABLE -->
+
+            <section class="dashboard-card rewards-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>Recent Rewards</h3>
+
+                        <p>
+
+                            Latest recorded employee spins
+
+                        </p>
+
+                    </div>
+
+                    <div class="table-actions">
+
+                        <button
+                            id="refresh-data"
+                            type="button"
+                            class="secondary-button"
+                            disabled
+                        >
+
+                            Refresh
+
+                        </button>
+
+                        <button
+                            id="export-csv"
+                            type="button"
+                            class="secondary-button"
+                            disabled
+                        >
+
+                            Export CSV
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="table-wrapper">
+
+                    <table class="rewards-table">
+
+                        <thead>
+
+                            <tr>
+
+                                <th scope="col">Employee</th>
+
+                                <th scope="col">Reward</th>
+
+                                <th scope="col">Spin Type</th>
+
+                                <th scope="col">Date &amp; Time</th>
+
+                                <th scope="col">Status</th>
+
+                                <th scope="col">Action</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="rewards-table-body">
+
+                            <tr>
+
+                                <td colspan="6">
+
+                                    <p class="empty-state">
+
+                                        Awaiting rewards data...
+
+                                    </p>
+
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- DASHBOARD STATUS -->
+
+            <p
+                id="dashboard-message"
+                class="dashboard-message"
+                role="status"
+                aria-live="polite"
+                hidden
+            ></p>
+
+
+
+            <!-- DASHBOARD FOOTER -->
+
+            <footer class="dashboard-footer">
+
+                UNCUT GEMS · PRIVATE MANAGEMENT PORTAL
+
+            </footer>
+
+        </main>
+
+    </section>
+
+</body>
+
+</html>

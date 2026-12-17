@@ -1,18 +1,978 @@
-* { box-sizing: border-box; }
-body { margin: 0; font-family: system-ui, sans-serif; background: #101827; color: #f8fafc; }
-main { max-width: 720px; margin: 32px auto; padding: 24px; text-align: center; }
-h1 { font-size: 2.5rem; margin-bottom: 8px; }
-label { display: block; margin: 24px 0 8px; }
-input, button { font: inherit; border-radius: 10px; padding: 14px; }
-input { width: min(100%, 360px); border: 1px solid #64748b; }
-button { border: 0; background: #fbbf24; color: #172033; font-weight: bold; cursor: pointer; width: min(100%, 360px); }
-button:disabled { opacity: .5; cursor: wait; }
-.wheel-wrap { position: relative; width: min(100%, 420px); margin: 32px auto 24px; }
-canvas { display: block; width: 100%; height: auto; border-radius: 50%; border: 5px solid white; transition: transform 4s cubic-bezier(.12,.7,.12,1); }
-.pointer { position: absolute; z-index: 1; left: 50%; top: -10px; transform: translateX(-50%); width: 0; height: 0; border-left: 17px solid transparent; border-right: 17px solid transparent; border-top: 34px solid white; }
-#result { color: #fbbf24; min-height: 32px; }
-section { background: #1e293b; border-radius: 16px; padding: 20px; }
-.table-wrap { overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; text-align: left; }
-th, td { padding: 12px; border-bottom: 1px solid #475569; overflow-wrap: anywhere; }
-@media (prefers-reduced-motion: reduce) { canvas { transition-duration: .01s; } }
+
+/* =========================================================
+   UNCUT GEMS
+   PREMIUM EDITION v3.2
+   Employee Rewards + Administrator Access
+   ========================================================= */
+
+
+/* =========================================================
+   01. TYPOGRAPHY
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+
+/* =========================================================
+   02. DESIGN SYSTEM
+   ========================================================= */
+
+:root {
+
+    --font-family: "Plus Jakarta Sans", sans-serif;
+
+    --sapphire: #20569A;
+    --deep-sapphire: #142F58;
+
+    --midnight: #0A1221;
+    --panel: #152031;
+    --input: #080F1D;
+
+    --platinum: #C4D5E7;
+    --border: #34465C;
+
+    --accent: #38BDF8;
+    --accent-light: #B3ECFF;
+
+    --text-primary: #F8FAFC;
+    --text-secondary: #CBD5E1;
+    --text-muted: #94A3B8;
+
+    --radius: 20px;
+
+}
+
+
+/* =========================================================
+   03. GLOBAL RESET
+   ========================================================= */
+
+* {
+
+    box-sizing: border-box;
+
+}
+
+[hidden] {
+
+    display: none !important;
+
+}
+
+html {
+
+    min-height: 100%;
+
+}
+
+body {
+
+    margin: 0;
+
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: var(--font-family);
+
+    color: var(--text-primary);
+
+    background: linear-gradient(
+        110deg,
+        #20569A 0%,
+        #142F58 38%,
+        #0A1221 85%
+    );
+
+    -webkit-font-smoothing: antialiased;
+
+}
+
+button,
+input,
+a {
+
+    font-family: inherit;
+
+}
+
+button,
+a {
+
+    -webkit-tap-highlight-color: transparent;
+
+}
+
+button:focus-visible,
+a:focus-visible {
+
+    outline: 2px solid var(--accent-light);
+    outline-offset: 5px;
+
+}
+
+
+/* =========================================================
+   04. MAIN APPLICATION
+   ========================================================= */
+
+main {
+
+    width: 100%;
+    max-width: 1120px;
+
+    padding: 40px 24px;
+
+}
+
+
+/* =========================================================
+   05. PREMIUM HEADER
+   ========================================================= */
+
+header {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 24px;
+
+    margin-bottom: 36px;
+    padding-bottom: 24px;
+
+    border-bottom: 1px solid rgba(196, 213, 231, 0.18);
+
+}
+
+.brand {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 6px;
+
+}
+
+header h1 {
+
+    margin: 0;
+
+    font-size: 32px;
+    font-weight: 800;
+
+    letter-spacing: -1.2px;
+
+    color: var(--text-primary);
+
+}
+
+.eyebrow {
+
+    display: block;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+
+    color: var(--accent-light);
+
+}
+
+.club {
+
+    color: var(--platinum);
+
+    white-space: nowrap;
+
+}
+
+
+/* =========================================================
+   06. ADMINISTRATOR ACCESS
+   NEW IN VERSION 3.2
+   ========================================================= */
+
+.header-actions {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 22px;
+
+}
+
+.admin-login {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 10px 15px;
+
+    background: rgba(10, 18, 33, 0.35);
+
+    border: 1px solid rgba(196, 213, 231, 0.30);
+
+    border-radius: 9px;
+
+    color: var(--platinum);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition:
+        background 180ms ease,
+        border-color 180ms ease,
+        color 180ms ease,
+        box-shadow 180ms ease;
+
+}
+
+.admin-login svg {
+
+    width: 14px;
+    height: 14px;
+
+    flex-shrink: 0;
+
+}
+
+.admin-login:hover {
+
+    background: rgba(56, 189, 248, 0.08);
+
+    border-color: var(--accent);
+
+    color: var(--accent-light);
+
+    box-shadow:
+        0 0 18px rgba(56, 189, 248, 0.08);
+
+}
+
+.admin-login:active {
+
+    background: rgba(56, 189, 248, 0.14);
+
+}
+
+
+/* =========================================================
+   07. MAIN TWO-COLUMN LAYOUT
+   ========================================================= */
+
+.layout {
+
+    display: grid;
+
+    grid-template-columns: 1.15fr 1fr;
+
+    align-items: center;
+
+    gap: 36px;
+
+}
+
+
+/* =========================================================
+   08. MIDNIGHT WHEEL CONTAINER
+   ========================================================= */
+
+.wheelbox {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 0;
+
+    padding: 32px 24px 24px;
+
+    background: var(--midnight);
+
+    border-radius: var(--radius);
+
+    border: 1px solid rgba(196, 213, 231, 0.12);
+
+    box-shadow:
+        0 24px 65px rgba(0, 0, 0, 0.24);
+
+}
+
+
+/* =========================================================
+   09. PREMIUM PRIZE WHEEL
+   ========================================================= */
+
+.wheel-wrap {
+
+    position: relative;
+
+    width: 100%;
+    max-width: 500px;
+
+    aspect-ratio: 1 / 1;
+
+}
+
+#wheel {
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    border-radius: 50%;
+
+    transform-origin: center center;
+
+    box-shadow:
+
+        0 0 0 5px #C4D5E7,
+
+        0 0 0 10px #405C7D,
+
+        0 0 35px rgba(56, 189, 248, 0.16);
+
+    will-change: transform;
+
+}
+
+
+/* =========================================================
+   10. METALLIC PLATINUM POINTER
+   ========================================================= */
+
+.pointer {
+
+    position: absolute;
+
+    top: -20px;
+    left: 50%;
+
+    width: 36px;
+    height: 44px;
+
+    transform: translateX(-50%);
+
+    z-index: 5;
+
+    background: linear-gradient(
+
+        120deg,
+
+        #FFFFFF 0%,
+        #C4D5E7 30%,
+        #8299B2 55%,
+        #E2E8F0 80%,
+        #FFFFFF 100%
+
+    );
+
+    clip-path: polygon(
+
+        0 0,
+        100% 0,
+        50% 100%
+
+    );
+
+    pointer-events: none;
+
+}
+
+
+/* =========================================================
+   11. EMPLOYEE ENTRY PANEL
+   ========================================================= */
+
+.panel {
+
+    min-width: 0;
+
+    padding: 32px;
+
+    background: var(--panel);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius);
+
+    box-shadow:
+        0 24px 65px rgba(0, 0, 0, 0.20);
+
+}
+
+.panel .eyebrow {
+
+    margin-bottom: 14px;
+
+}
+
+.panel h2 {
+
+    margin: 0 0 14px;
+
+    font-size: 42px;
+    font-weight: 800;
+
+    line-height: 1.12;
+
+    letter-spacing: -1.8px;
+
+    color: var(--text-primary);
+
+}
+
+.panel p {
+
+    margin: 0 0 24px;
+
+    font-size: 14px;
+    font-weight: 400;
+
+    line-height: 1.8;
+
+    color: var(--text-secondary);
+
+}
+
+
+/* =========================================================
+   12. EMPLOYEE NAME FIELD
+   ========================================================= */
+
+.panel label {
+
+    display: block;
+
+    margin-bottom: 9px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    color: var(--platinum);
+
+}
+
+.panel input {
+
+    display: block;
+
+    width: 100%;
+
+    min-height: 52px;
+
+    margin-bottom: 18px;
+    padding: 15px 16px;
+
+    background: var(--input);
+
+    border: 1px solid var(--border);
+
+    border-radius: 10px;
+
+    color: var(--text-primary);
+
+    font-size: 14px;
+    font-weight: 500;
+
+    outline: none;
+
+    transition:
+        border-color 180ms ease,
+        box-shadow 180ms ease;
+
+}
+
+.panel input::placeholder {
+
+    color: var(--text-muted);
+
+}
+
+.panel input:focus {
+
+    border-color: var(--accent);
+
+    box-shadow:
+        0 0 0 3px rgba(56, 189, 248, 0.12);
+
+}
+
+.panel input:disabled {
+
+    opacity: 0.65;
+
+    cursor: not-allowed;
+
+}
+
+
+/* =========================================================
+   13. PREMIUM SPIN BUTTON
+   ========================================================= */
+
+#spin-button {
+
+    display: block;
+
+    width: 100%;
+
+    min-height: 54px;
+
+    padding: 17px 18px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+
+        110deg,
+
+        #B3ECFF 0%,
+        #38BDF8 100%
+
+    );
+
+    color: #080F1D;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    letter-spacing: 1.1px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 24px rgba(56, 189, 248, 0.18);
+
+    transition:
+
+        transform 180ms ease,
+
+        box-shadow 180ms ease,
+
+        opacity 180ms ease;
+
+}
+
+#spin-button:hover:not(:disabled) {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 30px rgba(56, 189, 248, 0.28);
+
+}
+
+#spin-button:active:not(:disabled) {
+
+    transform: translateY(0);
+
+}
+
+#spin-button:disabled {
+
+    opacity: 0.55;
+
+    cursor: not-allowed;
+
+    box-shadow: none;
+
+}
+
+
+/* =========================================================
+   14. REWARD RESULT
+   ========================================================= */
+
+#result {
+
+    margin: 20px 0 12px;
+
+    color: #B9EDFF;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+
+}
+
+#result:empty {
+
+    display: none;
+
+}
+
+
+/* =========================================================
+   15. FINISH AND RESET BUTTON
+   ========================================================= */
+
+#reset {
+
+    display: block;
+
+    width: 100%;
+
+    min-height: 48px;
+
+    padding: 13px 16px;
+
+    background: transparent;
+
+    border: 1px solid var(--accent);
+
+    border-radius: 10px;
+
+    color: var(--accent-light);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+
+        background 180ms ease,
+
+        border-color 180ms ease,
+
+        box-shadow 180ms ease;
+
+}
+
+#reset:hover {
+
+    background: rgba(56, 189, 248, 0.08);
+
+    border-color: var(--accent-light);
+
+    box-shadow:
+        0 0 20px rgba(56, 189, 248, 0.08);
+
+}
+
+
+/* =========================================================
+   16. EMPLOYEE INSTRUCTIONS
+   ========================================================= */
+
+.panel .hint {
+
+    margin: 18px 0 0;
+
+    font-size: 11px;
+    font-weight: 500;
+
+    line-height: 1.7;
+
+    color: var(--text-muted);
+
+    text-align: center;
+
+}
+
+
+/* =========================================================
+   17. PREMIUM FOOTER
+   ========================================================= */
+
+footer {
+
+    margin-top: 36px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(196, 213, 231, 0.12);
+
+    text-align: center;
+
+    color: var(--text-muted);
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+}
+
+
+/* =========================================================
+   18. TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    main {
+
+        padding: 32px 24px;
+
+    }
+
+    .layout {
+
+        gap: 24px;
+
+    }
+
+    .panel {
+
+        padding: 26px;
+
+    }
+
+    .panel h2 {
+
+        font-size: 36px;
+
+    }
+
+    .header-actions {
+
+        gap: 14px;
+
+    }
+
+    header h1 {
+
+        font-size: 28px;
+
+    }
+
+    .club {
+
+        font-size: 10px;
+
+    }
+
+}
+
+
+/* =========================================================
+   19. MOBILE RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    body {
+
+        align-items: flex-start;
+
+    }
+
+    main {
+
+        padding: 24px 18px;
+
+    }
+
+    header {
+
+        gap: 12px;
+
+        margin-bottom: 26px;
+        padding-bottom: 20px;
+
+    }
+
+    header h1 {
+
+        font-size: 24px;
+
+        letter-spacing: -0.8px;
+
+    }
+
+    .brand .eyebrow {
+
+        font-size: 9px;
+
+        letter-spacing: 1.5px;
+
+    }
+
+    .header-actions {
+
+        flex-direction: column;
+
+        align-items: flex-end;
+
+        gap: 8px;
+
+    }
+
+    .club {
+
+        font-size: 8px;
+
+        letter-spacing: 1.4px;
+
+    }
+
+    .admin-login {
+
+        padding: 8px 11px;
+
+        font-size: 10px;
+
+    }
+
+    .layout {
+
+        grid-template-columns: 1fr;
+
+        gap: 24px;
+
+    }
+
+    .wheelbox {
+
+        padding: 32px 26px 26px;
+
+    }
+
+    .wheel-wrap {
+
+        max-width: 440px;
+
+    }
+
+    .panel {
+
+        padding: 26px;
+
+    }
+
+    .panel h2 {
+
+        font-size: 36px;
+
+    }
+
+    footer {
+
+        margin-top: 28px;
+
+        font-size: 9px;
+
+        letter-spacing: 1.4px;
+
+    }
+
+}
+
+
+/* =========================================================
+   20. SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+    main {
+
+        padding: 20px 14px;
+
+    }
+
+    header h1 {
+
+        font-size: 20px;
+
+    }
+
+    .brand .eyebrow {
+
+        font-size: 8px;
+
+    }
+
+    .club {
+
+        display: none;
+
+    }
+
+    .admin-login {
+
+        gap: 5px;
+
+        padding: 8px 9px;
+
+        font-size: 10px;
+
+    }
+
+    .wheelbox {
+
+        padding: 30px 22px 22px;
+
+    }
+
+    .panel {
+
+        padding: 22px;
+
+    }
+
+    .panel h2 {
+
+        font-size: 32px;
+
+    }
+
+    .pointer {
+
+        width: 30px;
+        height: 38px;
+
+        top: -17px;
+
+    }
+
+}
+
+
+/* =========================================================
+   21. REDUCED MOTION PREFERENCES
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        transition: none !important;
+
+    }
+
+}
+
+
+/* =========================================================
+   END OF UNCUT GEMS v3.2 STYLESHEET
+   ========================================================= */

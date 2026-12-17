@@ -1,30 +1,218 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Employee Spin Wheel</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#0A1221"
+    >
+
+    <title>UNCUT GEMS | Employee Rewards</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
 </head>
+
 <body>
-  <main>
-    <h1>Spin to Win!</h1>
-    <p>Enter your name and give the wheel a spin.</p>
-    <form id="spin-form">
-      <label for="employee">Employee name</label>
-      <input id="employee" required maxlength="100" placeholder="Enter your name">
-      <div class="wheel-wrap">
-        <div class="pointer" aria-hidden="true"></div>
-        <canvas id="wheel" width="600" height="600" aria-label="Prize wheel"></canvas>
-      </div>
-      <button id="spin-button" type="submit">Spin the wheel</button>
-    </form>
-    <h2 id="result" role="status" aria-live="polite"></h2>
-    <section>
-      <h2>Spin history</h2>
-      <div class="table-wrap"><table><thead><tr><th>Name</th><th>Result</th><th>Date</th></tr></thead><tbody id="history"></tbody></table></div>
-    </section>
-  </main>
+
+    <main>
+
+        <!-- ==========================================
+             UNCUT GEMS HEADER
+             ========================================== -->
+
+        <header>
+
+            <div class="brand">
+
+                <h1>💎 UNCUT GEMS</h1>
+
+                <span class="eyebrow">
+                    Employee Rewards
+                </span>
+
+            </div>
+
+            <div class="header-actions">
+
+                <span class="eyebrow club">
+                    Rewards Club
+                </span>
+
+                <!-- Private administrator access -->
+
+                <a
+                    href="admin.html"
+                    class="admin-login"
+                    aria-label="Administrator login"
+                >
+
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+
+                        <rect
+                            x="3"
+                            y="11"
+                            width="18"
+                            height="11"
+                            rx="2"
+                        />
+
+                        <path
+                            d="M7 11V7a5 5 0 0 1 10 0v4"
+                        />
+
+                    </svg>
+
+                    <span>Admin Login</span>
+
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <!-- ==========================================
+             EMPLOYEE REWARDS EXPERIENCE
+             ========================================== -->
+
+        <form id="spin-form" class="layout">
+
+
+            <!-- PREMIUM GEMSTONE WHEEL -->
+
+            <div class="wheelbox">
+
+                <div class="wheel-wrap">
+
+                    <div
+                        class="pointer"
+                        aria-hidden="true"
+                    ></div>
+
+                    <canvas
+                        id="wheel"
+                        width="800"
+                        height="800"
+                        aria-label="Eight-segment prize wheel"
+                    ></canvas>
+
+                </div>
+
+            </div>
+
+
+            <!-- EMPLOYEE ENTRY PANEL -->
+
+            <div class="panel">
+
+                <span class="eyebrow">
+                    Your Chance to Shine
+                </span>
+
+                <h2>Spin to win.</h2>
+
+                <p>
+                    Great work deserves great rewards.
+                    Give the wheel a spin and discover
+                    your next reward.
+                </p>
+
+
+                <!-- EMPLOYEE NAME -->
+
+                <label for="employee">
+                    Employee name
+                </label>
+
+                <input
+                    type="text"
+                    id="employee"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    maxlength="100"
+                    required
+                >
+
+
+                <!-- SPIN BUTTON -->
+
+                <button
+                    id="spin-button"
+                    type="submit"
+                >
+                    ✦ &nbsp; SPIN THE WHEEL
+                </button>
+
+
+                <!-- REWARD RESULT -->
+
+                <p
+                    id="result"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+
+                <!-- FINISH AND RESET -->
+
+                <button
+                    id="reset"
+                    type="button"
+                    hidden
+                >
+                    Finish &amp; Reset
+                </button>
+
+
+                <!-- SPIN INSTRUCTIONS -->
+
+                <p id="hint" class="hint">
+
+                    One spin per entry.
+                    Win a bonus for one extra chance.
+
+                </p>
+
+            </div>
+
+        </form>
+
+
+        <!-- ==========================================
+             FOOTER
+             ========================================== -->
+
+        <footer>
+
+            UNCUT GEMS · EMPLOYEE REWARDS
+
+        </footer>
+
+    </main>
+
 </body>
+
 </html>
