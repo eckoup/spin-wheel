@@ -1,9 +1,23 @@
-/* =========================================================
-   UNCUT GEMS
-   PREMIUM MANAGEMENT EDITION v3.3
-   Advanced Employee Rewards Management
-   ========================================================= */
 
+/**
+ * ============================================================
+ * UNCUT GEMS
+ * Employee Rewards & Management Platform
+ * ============================================================
+ *
+ * Architected & Engineered by Emrys
+ *
+ * Full-Stack Development
+ * UI/UX Design
+ * Database Architecture
+ *
+ * @author  Emrys K
+ * @project UNCUT GEMS
+ * @version 3.4.0
+ * @since   2026
+ *
+ * ============================================================
+ */
 /* 01. SUPABASE CONFIGURATION */
 
 import { createClient } from

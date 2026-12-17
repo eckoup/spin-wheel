@@ -4754,3 +4754,124 @@ body:has(.employee-dialog[open]) {
    END OF UNCUT GEMS
    PREMIUM MANAGEMENT EDITION v3.3
    ========================================================= */
+/* ============================================================
+   OFFICIAL DEVELOPER SIGNATURE
+   Architected & Engineered by Emrys
+   ============================================================ */
+
+.developer-signature {
+    width: 100%;
+    max-width: 600px;
+    margin: 24px auto 0;
+    padding: 0 16px 24px;
+    text-align: center;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+/* Metallic Divider */
+
+.developer-divider {
+    width: 100%;
+    height: 1px;
+    margin: 0 auto 20px;
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        #34465C 25%,
+        #64748B 50%,
+        #34465C 75%,
+        transparent 100%
+    );
+}
+
+/* Primary Developer Attribution */
+
+.developer-credit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 8px;
+    color: #C4D5E7;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.6;
+    letter-spacing: 0.2px;
+}
+
+/* Sapphire Developer Icon */
+
+.developer-icon {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    color: #38BDF8;
+}
+
+/* Developer Name */
+
+.developer-credit strong {
+    color: #E2E8F0;
+    font-weight: 700;
+}
+
+/* Technical Specialties */
+
+.developer-specialties {
+    margin: 0 0 10px;
+    color: #94A3B8;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.8;
+    letter-spacing: 0.3px;
+}
+
+/* Application Version */
+
+.developer-version {
+    margin: 0;
+    color: #94A3B8;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: 1px;
+}
+
+/* Mobile Responsiveness */
+
+@media (max-width: 600px) {
+    .developer-signature {
+        margin-top: 20px;
+        padding: 0 12px 20px;
+    }
+
+    .developer-divider {
+        margin-bottom: 16px;
+    }
+
+    .developer-credit {
+        font-size: 12px;
+        gap: 6px;
+    }
+
+    .developer-icon {
+        width: 16px;
+        height: 16px;
+    }
+
+    .developer-specialties {
+        font-size: 10px;
+        line-height: 1.8;
+    }
+
+    .developer-version {
+        font-size: 9px;
+        letter-spacing: 0.6px;
+    }
+}
+
+/* ============================================================
+   END OFFICIAL DEVELOPER SIGNATURE
+   ============================================================ */
