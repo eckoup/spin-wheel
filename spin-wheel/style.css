@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #101827; color: #f8fafc; }
+main { max-width: 720px; margin: 32px auto; padding: 24px; text-align: center; }
+h1 { font-size: 2.5rem; margin-bottom: 8px; }
+label { display: block; margin: 24px 0 8px; }
+input, button { font: inherit; border-radius: 10px; padding: 14px; }
+input { width: min(100%, 360px); border: 1px solid #64748b; }
+button { border: 0; background: #fbbf24; color: #172033; font-weight: bold; cursor: pointer; width: min(100%, 360px); }
+button:disabled { opacity: .5; cursor: wait; }
+.wheel-wrap { position: relative; width: min(100%, 420px); margin: 32px auto 24px; }
+canvas { display: block; width: 100%; height: auto; border-radius: 50%; border: 5px solid white; transition: transform 4s cubic-bezier(.12,.7,.12,1); }
+.pointer { position: absolute; z-index: 1; left: 50%; top: -10px; transform: translateX(-50%); width: 0; height: 0; border-left: 17px solid transparent; border-right: 17px solid transparent; border-top: 34px solid white; }
+#result { color: #fbbf24; min-height: 32px; }
+section { background: #1e293b; border-radius: 16px; padding: 20px; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: 12px; border-bottom: 1px solid #475569; overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) { canvas { transition-duration: .01s; } }

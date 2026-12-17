@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Spin Wheel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Spin to Win!</h1>
+    <p>Enter your name and give the wheel a spin.</p>
+    <form id="spin-form">
+      <label for="employee">Employee name</label>
+      <input id="employee" required maxlength="100" placeholder="Enter your name">
+      <div class="wheel-wrap">
+        <div class="pointer" aria-hidden="true"></div>
+        <canvas id="wheel" width="600" height="600" aria-label="Prize wheel"></canvas>
+      </div>
+      <button id="spin-button" type="submit">Spin the wheel</button>
+    </form>
+    <h2 id="result" role="status" aria-live="polite"></h2>
+    <section>
+      <h2>Spin history</h2>
+      <div class="table-wrap"><table><thead><tr><th>Name</th><th>Result</th><th>Date</th></tr></thead><tbody id="history"></tbody></table></div>
+    </section>
+  </main>
+</body>
+</html>
