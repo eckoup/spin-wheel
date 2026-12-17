@@ -6,20 +6,12 @@
 
     <meta charset="UTF-8">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <meta
-        name="theme-color"
-        content="#0A1221"
-    >
+    <meta name="theme-color" content="#0A1221">
 
-    <meta
-        name="robots"
-        content="noindex, nofollow"
-    >
+    <meta name="robots" content="noindex, nofollow">
 
     <title>UNCUT GEMS | Management Portal</title>
 
@@ -31,9 +23,15 @@
 
 <body>
 
-    <!-- ==========================================
-         ADMINISTRATOR LOGIN
-         ========================================== -->
+    <!-- =================================================
+         UNCUT GEMS
+         PREMIUM MANAGEMENT EDITION v3.3
+         ================================================= -->
+
+
+    <!-- =================================================
+         01. ADMINISTRATOR LOGIN
+         ================================================= -->
 
     <section id="login-screen" class="login-screen">
 
@@ -55,41 +53,30 @@
 
         </header>
 
-
         <main class="login-main">
 
             <div class="login-card">
 
-
-                <!-- SECURITY EMBLEM -->
-
                 <div class="security-emblem">
 
-                    <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="32"
-                        height="32"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.5"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                    >
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                         width="32"
+                         height="32"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.7"
+                         stroke-linecap="round"
+                         stroke-linejoin="round"
+                         aria-hidden="true">
 
-                        <path
-                            d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"
-                        />
+                        <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
 
                         <path d="m9 12 2 2 4-4"/>
 
                     </svg>
 
                 </div>
-
-
-                <!-- LOGIN INTRODUCTION -->
 
                 <div class="login-intro">
 
@@ -110,13 +97,7 @@
 
                 </div>
 
-
-                <!-- LOGIN FORM -->
-
-                <form id="login-form">
-
-
-                    <!-- USERNAME -->
+                <form id="login-form" method="post">
 
                     <div class="form-group">
 
@@ -128,44 +109,37 @@
 
                         <div class="input-wrapper">
 
-                            <svg
-                                width="18"
-                                height="18"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="1.6"
-                                aria-hidden="true"
-                            >
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                 width="18"
+                                 height="18"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 aria-hidden="true">
 
-                                <circle cx="12" cy="8" r="4"/>
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
 
-                                <path
-                                    d="M4 21v-2a8 8 0 0 1 16 0v2"
-                                />
+                                <circle cx="12" cy="7" r="4"/>
 
                             </svg>
 
-                            <input
-                                type="text"
-                                id="username"
-                                name="username"
-                                placeholder="Enter your username"
-                                autocomplete="username"
-                                autocapitalize="none"
-                                spellcheck="false"
-                                minlength="3"
-                                maxlength="32"
-                                pattern="[A-Za-z0-9_\-]+"
-                                required
-                            >
+                            <input type="text"
+                                   id="username"
+                                   placeholder="Enter your username"
+                                   autocomplete="username"
+                                   autocapitalize="none"
+                                   spellcheck="false"
+                                   minlength="3"
+                                   maxlength="32"
+                                   pattern="[A-Za-z0-9_\-]+"
+                                   required>
 
                         </div>
 
                     </div>
-
-
-                    <!-- PASSWORD -->
 
                     <div class="form-group">
 
@@ -177,66 +151,51 @@
 
                         <div class="input-wrapper">
 
-                            <svg
-                                width="18"
-                                height="18"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="1.6"
-                                aria-hidden="true"
-                            >
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                 width="18"
+                                 height="18"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 aria-hidden="true">
 
-                                <rect
-                                    x="3"
-                                    y="11"
-                                    width="18"
-                                    height="11"
-                                    rx="2"
-                                />
+                                <rect x="3" y="11"
+                                      width="18" height="11"
+                                      rx="2"/>
 
-                                <path
-                                    d="M7 11V7a5 5 0 0 1 10 0v4"
-                                />
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
 
                             </svg>
 
-                            <input
-                                type="password"
-                                id="password"
-                                name="password"
-                                placeholder="Enter your password"
-                                autocomplete="current-password"
-                                required
-                            >
+                            <input type="password"
+                                   id="password"
+                                   placeholder="Enter your password"
+                                   autocomplete="current-password"
+                                   required>
 
-                            <button
-                                type="button"
-                                id="toggle-password"
-                                class="password-toggle"
-                                aria-label="Show password"
-                                aria-pressed="false"
-                            >
+                            <button type="button"
+                                    id="toggle-password"
+                                    class="password-toggle"
+                                    aria-label="Show password"
+                                    aria-pressed="false">
 
-                                <svg
-                                    width="18"
-                                    height="18"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="1.6"
-                                    aria-hidden="true"
-                                >
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                     width="18"
+                                     height="18"
+                                     viewBox="0 0 24 24"
+                                     fill="none"
+                                     stroke="currentColor"
+                                     stroke-width="1.7"
+                                     stroke-linecap="round"
+                                     stroke-linejoin="round"
+                                     aria-hidden="true">
 
-                                    <path
-                                        d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"
-                                    />
+                                    <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/>
 
-                                    <circle
-                                        cx="12"
-                                        cy="12"
-                                        r="3"
-                                    />
+                                    <circle cx="12" cy="12" r="3"/>
 
                                 </svg>
 
@@ -246,26 +205,18 @@
 
                     </div>
 
+                    <p id="login-message"
+                       class="login-message"
+                       role="status"
+                       aria-live="polite"
+                       hidden>
 
-                    <!-- AUTHENTICATION STATUS -->
+                    </p>
 
-                    <p
-                        id="login-message"
-                        class="login-message"
-                        role="status"
-                        aria-live="polite"
-                        hidden
-                    ></p>
-
-
-                    <!-- SIGN IN -->
-
-                    <button
-                        id="login-button"
-                        class="primary-button"
-                        type="submit"
-                        disabled
-                    >
+                    <button id="login-button"
+                            class="primary-button"
+                            type="submit"
+                            disabled>
 
                         <span>Sign in to dashboard</span>
 
@@ -281,34 +232,26 @@
 
                 </form>
 
-
-                <!-- SECURITY NOTICE -->
-
                 <div class="security-notice">
 
-                    <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.6"
-                        aria-hidden="true"
-                    >
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                         width="16"
+                         height="16"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.7"
+                         stroke-linecap="round"
+                         stroke-linejoin="round"
+                         aria-hidden="true">
 
-                        <path
-                            d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"
-                        />
+                        <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
 
                         <path d="m9 12 2 2 4-4"/>
 
                     </svg>
 
-                    <span>
-
-                        Authorized administrators only
-
-                    </span>
+                    <span>Authorized administrators only</span>
 
                 </div>
 
@@ -316,32 +259,27 @@
 
         </main>
 
-
         <footer class="login-footer">
 
-            UNCUT GEMS · MANAGEMENT PORTAL · V3.2
+            UNCUT GEMS · MANAGEMENT PORTAL · V3.3
 
         </footer>
 
     </section>
 
 
+    <!-- =================================================
+         02. PRIVATE MANAGEMENT DASHBOARD
+         ================================================= -->
 
-    <!-- ==========================================
-         PRIVATE MANAGEMENT DASHBOARD
-
-         Hidden until administrator authorization
-         has been verified by admin.js.
-         ========================================== -->
-
-    <section
-        id="dashboard-screen"
-        class="dashboard-screen"
-        hidden
-    >
+    <section id="dashboard-screen"
+             class="dashboard-screen"
+             hidden>
 
 
-        <!-- DASHBOARD SIDEBAR -->
+        <!-- =============================================
+             03. SIDEBAR NAVIGATION
+             ============================================= -->
 
         <aside class="sidebar">
 
@@ -357,25 +295,20 @@
 
             </div>
 
-
             <span class="navigation-label">
 
                 Workspace
 
             </span>
 
+            <nav class="dashboard-nav"
+                 aria-label="Dashboard navigation">
 
-            <nav
-                class="dashboard-nav"
-                aria-label="Dashboard navigation"
-            >
-
-                <button
-                    type="button"
-                    class="nav-item active"
-                    data-view="overview"
-                    aria-current="page"
-                >
+                <button type="button"
+                        class="nav-item active"
+                        data-view="overview"
+                        aria-controls="view-overview"
+                        aria-current="page">
 
                     <span aria-hidden="true">▦</span>
 
@@ -383,12 +316,11 @@
 
                 </button>
 
-                <button
-                    type="button"
-                    class="nav-item"
-                    data-view="employees"
-                    disabled
-                >
+                <button type="button"
+                        class="nav-item"
+                        data-view="employees"
+                        aria-controls="view-employees"
+                        disabled>
 
                     <span aria-hidden="true">♙</span>
 
@@ -396,12 +328,11 @@
 
                 </button>
 
-                <button
-                    type="button"
-                    class="nav-item"
-                    data-view="rewards"
-                    disabled
-                >
+                <button type="button"
+                        class="nav-item"
+                        data-view="rewards"
+                        aria-controls="view-rewards"
+                        disabled>
 
                     <span aria-hidden="true">◇</span>
 
@@ -409,12 +340,11 @@
 
                 </button>
 
-                <button
-                    type="button"
-                    class="nav-item"
-                    data-view="reports"
-                    disabled
-                >
+                <button type="button"
+                        class="nav-item"
+                        data-view="reports"
+                        aria-controls="view-reports"
+                        disabled>
 
                     <span aria-hidden="true">▤</span>
 
@@ -424,13 +354,9 @@
 
             </nav>
 
-
             <div class="sidebar-bottom">
 
-                <a
-                    href="index.html"
-                    class="nav-item"
-                >
+                <a href="index.html" class="nav-item">
 
                     <span aria-hidden="true">↗</span>
 
@@ -438,11 +364,9 @@
 
                 </a>
 
-                <button
-                    id="logout-button"
-                    type="button"
-                    class="nav-item logout-button"
-                >
+                <button id="logout-button"
+                        type="button"
+                        class="nav-item logout-button">
 
                     <span aria-hidden="true">↪</span>
 
@@ -452,7 +376,7 @@
 
                 <div class="sidebar-version">
 
-                    Premium Edition v3.2
+                    Premium Edition v3.3
 
                 </div>
 
@@ -461,13 +385,11 @@
         </aside>
 
 
-
-        <!-- MAIN DASHBOARD WORKSPACE -->
+        <!-- =============================================
+             04. MAIN MANAGEMENT WORKSPACE
+             ============================================= -->
 
         <main class="dashboard-main">
-
-
-            <!-- DASHBOARD HEADER -->
 
             <header class="dashboard-header">
 
@@ -479,13 +401,13 @@
 
                     </span>
 
-                    <h1>
+                    <h1 id="page-title">
 
                         Management Overview
 
                     </h1>
 
-                    <p>
+                    <p id="page-description">
 
                         Monitor employee engagement and rewards.
 
@@ -493,16 +415,13 @@
 
                 </div>
 
-
-                <!-- ADMINISTRATOR PROFILE -->
-
                 <div class="admin-profile">
 
-                    <div
-                        id="admin-avatar"
-                        class="admin-avatar"
-                        aria-hidden="true"
-                    ></div>
+                    <div id="admin-avatar"
+                         class="admin-avatar"
+                         aria-hidden="true">
+
+                    </div>
 
                     <div class="admin-profile-details">
 
@@ -517,59 +436,1845 @@
             </header>
 
 
+            <!-- =========================================
+                 05. OVERVIEW PAGE
+                 ========================================= -->
 
-            <!-- WELCOME PANEL -->
+            <section id="view-overview"
+                     class="dashboard-view"
+                     aria-label="Management overview">
 
-            <section class="welcome-banner">
+                <section class="welcome-banner">
+
+                    <div>
+
+                        <span class="eyebrow">
+
+                            Employee Rewards Program
+
+                        </span>
+
+                        <h2 id="welcome-message">
+
+                            Welcome back.
+
+                        </h2>
+
+                        <p>
+
+                            Your employee rewards performance,
+                            all in one place.
+
+                        </p>
+
+                    </div>
+
+                    <div class="connection-status">
+
+                        <span id="connection-indicator"
+                              class="status-dot">
+
+                        </span>
+
+                        <span id="connection-label">
+
+                            Connecting...
+
+                        </span>
+
+                    </div>
+
+                </section>
+
+
+                <!-- OVERVIEW STATISTICS -->
+
+                <section class="stats-grid"
+                         aria-label="Rewards statistics">
+
+                    <article class="stat-card">
+
+                        <span class="stat-label">
+
+                            Total Spins
+
+                        </span>
+
+                        <strong id="total-spins"
+                                class="stat-value">
+
+                            —
+
+                        </strong>
+
+                        <span class="stat-description">
+
+                            Recorded wheel spins
+
+                        </span>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <span class="stat-label">
+
+                            Points Awarded
+
+                        </span>
+
+                        <strong id="total-points"
+                                class="stat-value">
+
+                            —
+
+                        </strong>
+
+                        <span class="stat-description">
+
+                            Total reward points
+
+                        </span>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <span class="stat-label">
+
+                            Gift Cards Awarded
+
+                        </span>
+
+                        <strong id="total-gift-cards"
+                                class="stat-value">
+
+                            —
+
+                        </strong>
+
+                        <span class="stat-description">
+
+                            Total gift card value
+
+                        </span>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <span class="stat-label">
+
+                            Unique Employee Names
+
+                        </span>
+
+                        <strong id="total-employees"
+                                class="stat-value">
+
+                            —
+
+                        </strong>
+
+                        <span class="stat-description">
+
+                            Recorded participant names
+
+                        </span>
+
+                    </article>
+
+                </section>
+
+
+                <!-- OVERVIEW ANALYTICS -->
+
+                <section class="analytics-grid">
+
+                    <article class="dashboard-card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <h3>Employee Engagement</h3>
+
+                                <p>Recorded spin activity</p>
+
+                            </div>
+
+                        </div>
+
+                        <div id="engagement-chart"
+                             class="chart-container">
+
+                            <p class="empty-state">
+
+                                Awaiting rewards data...
+
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="dashboard-card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <h3>Reward Distribution</h3>
+
+                                <p>Breakdown of awarded rewards</p>
+
+                            </div>
+
+                        </div>
+
+                        <div id="reward-distribution"
+                             class="distribution-container">
+
+                            <p class="empty-state">
+
+                                Awaiting rewards data...
+
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+
+                <!-- RECENT REWARDS -->
+
+                <section class="dashboard-card rewards-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <h3>Recent Rewards</h3>
+
+                            <p>Latest recorded employee spins</p>
+
+                        </div>
+
+                        <div class="table-actions">
+
+                            <button id="refresh-data"
+                                    type="button"
+                                    class="secondary-button"
+                                    disabled>
+
+                                Refresh
+
+                            </button>
+
+                            <button id="export-csv"
+                                    type="button"
+                                    class="secondary-button"
+                                    disabled>
+
+                                Export CSV
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="table-wrapper">
+
+                        <table class="rewards-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th scope="col">Employee</th>
+
+                                    <th scope="col">Reward</th>
+
+                                    <th scope="col">Spin Type</th>
+
+                                    <th scope="col">Date &amp; Time</th>
+
+                                    <th scope="col">Status</th>
+
+                                    <th scope="col">Action</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="rewards-table-body">
+
+                                <tr>
+
+                                    <td colspan="6">
+
+                                        <p class="empty-state">
+
+                                            Awaiting rewards data...
+
+                                        </p>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+
+            <!-- =========================================
+                 06. EMPLOYEES PAGE
+                 ========================================= -->
+
+            <section id="view-employees"
+                     class="dashboard-view"
+                     aria-label="Employee directory"
+                     hidden>
+
+                <section class="page-banner">
+
+                    <div>
+
+                        <span class="eyebrow">
+
+                            People &amp; Participation
+
+                        </span>
+
+                        <h2>Employee Directory</h2>
+
+                        <p>
+
+                            Explore individual participation,
+                            reward histories and accumulated rewards.
+
+                        </p>
+
+                    </div>
+
+                    <div class="page-banner-icon"
+                         aria-hidden="true">
+
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                             width="36"
+                             height="36"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+
+                            <circle cx="9" cy="7" r="4"/>
+
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+
+                        </svg>
+
+                    </div>
+
+                </section>
+
+
+                <!-- EMPLOYEE STATISTICS -->
+
+                <section class="stats-grid"
+                         aria-label="Employee statistics">
+
+                    <article class="stat-card">
+
+                        <span class="stat-label">
+
+                            Total Participants
+
+                        </span>
+
+                        <strong id="employee-total"
+                                class="stat-value">—</strong>
+
+                        <span class="stat-description">
+
+                            Unique recorded names
+
+                        </span>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <span class="stat-label">
+
+                            Active This Month
+
+                        </span>
+
+                        <strong id="employee-active"
+                                class="stat-value">—</strong>
+
+                        <span class="stat-description">
+
+                            Participants this calendar month
+
+                        </span>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <span class="stat-label">
+
+                            Average Spins
+
+                        </span>
+
+                        <strong id="employee-average-spins"
+                                class="stat-value">—</strong>
+
+                        <span class="stat-description">
+
+                            Recorded spins per participant
+
+                        </span>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <span class="stat-label">
+
+                            Repeat Participants
+
+                        </span>
+
+                        <strong id="employee-repeat"
+                                class="stat-value">—</strong>
+
+                        <span class="stat-description">
+
+                            Names with multiple spin sessions
+
+                        </span>
+
+                    </article>
+
+                </section>
+
+
+                <!-- EMPLOYEE DIRECTORY TABLE -->
+
+                <section class="dashboard-card directory-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <h3>All Employees</h3>
+
+                            <p>
+
+                                Select an employee to review
+                                their individual reward history.
+
+                            </p>
+
+                        </div>
+
+                        <div class="table-actions">
+
+                            <button id="employees-refresh"
+                                    type="button"
+                                    class="secondary-button">
+
+                                Refresh
+
+                            </button>
+
+                            <button id="employees-export"
+                                    type="button"
+                                    class="secondary-button">
+
+                                Export CSV
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EMPLOYEE SEARCH AND SORTING -->
+
+                    <div class="filter-toolbar">
+
+                        <div class="filter-group search-group">
+
+                            <label for="employee-search">
+
+                                Search employees
+
+                            </label>
+
+                            <div class="search-wrapper">
+
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                     width="18"
+                                     height="18"
+                                     viewBox="0 0 24 24"
+                                     fill="none"
+                                     stroke="currentColor"
+                                     stroke-width="1.7"
+                                     stroke-linecap="round"
+                                     aria-hidden="true">
+
+                                    <circle cx="11" cy="11" r="8"/>
+
+                                    <path d="m21 21-4.35-4.35"/>
+
+                                </svg>
+
+                                <input type="search"
+                                       id="employee-search"
+                                       class="filter-input"
+                                       placeholder="Search by employee name..."
+                                       autocomplete="off">
+
+                            </div>
+
+                        </div>
+
+                        <div class="filter-group">
+
+                            <label for="employee-sort">
+
+                                Sort by
+
+                            </label>
+
+                            <select id="employee-sort"
+                                    class="filter-select">
+
+                                <option value="recent">
+
+                                    Most recent activity
+
+                                </option>
+
+                                <option value="name-asc">
+
+                                    Name A–Z
+
+                                </option>
+
+                                <option value="name-desc">
+
+                                    Name Z–A
+
+                                </option>
+
+                                <option value="spins-desc">
+
+                                    Most spins
+
+                                </option>
+
+                                <option value="points-desc">
+
+                                    Most points
+
+                                </option>
+
+                                <option value="gift-desc">
+
+                                    Highest gift card value
+
+                                </option>
+
+                                <option value="pending-desc">
+
+                                    Most pending rewards
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                    <p id="employee-result-count"
+                       class="results-count"
+                       aria-live="polite">
+
+                        Awaiting employee data...
+
+                    </p>
+
+                    <div class="table-wrapper">
+
+                        <table class="rewards-table employee-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th scope="col">Employee</th>
+
+                                    <th scope="col">Spins</th>
+
+                                    <th scope="col">Points</th>
+
+                                    <th scope="col">Gift Cards</th>
+
+                                    <th scope="col">Pending</th>
+
+                                    <th scope="col">Last Activity</th>
+
+                                    <th scope="col">Action</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="employees-table-body">
+
+                                <tr>
+
+                                    <td colspan="7">
+
+                                        <p class="empty-state">
+
+                                            Awaiting employee data...
+
+                                        </p>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <div class="pagination">
+
+                        <span id="employee-page-info"
+                              class="pagination-info">
+
+                            Page 1 of 1
+
+                        </span>
+
+                        <div class="pagination-actions">
+
+                            <button id="employee-prev"
+                                    type="button"
+                                    class="secondary-button"
+                                    disabled>
+
+                                ← Previous
+
+                            </button>
+
+                            <button id="employee-next"
+                                    type="button"
+                                    class="secondary-button"
+                                    disabled>
+
+                                Next →
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <p class="data-note">
+
+                    Employee records are grouped by normalized
+                    participant name. Identical names may represent
+                    different individuals.
+
+                </p>
+
+            </section>
+
+
+            <!-- =========================================
+                 07. REWARDS PAGE
+                 ========================================= -->
+
+            <section id="view-rewards"
+                     class="dashboard-view"
+                     aria-label="Reward management"
+                     hidden>
+
+                <section class="page-banner">
+
+                    <div>
+
+                        <span class="eyebrow">
+
+                            Reward Operations
+
+                        </span>
+
+                        <h2>Reward Management</h2>
+
+                        <p>
+
+                            Track outstanding rewards, manage
+                            fulfillment and review delivered rewards.
+
+                        </p>
+
+                    </div>
+
+                    <div class="page-banner-icon"
+                         aria-hidden="true">
+
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                             width="36"
+                             height="36"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <rect x="3" y="8"
+                                  width="18" height="4"
+                                  rx="1"/>
+
+                            <path d="M5 12v9h14v-9"/>
+
+                            <path d="M12 8v13"/>
+
+                            <path d="M12 8H7.5A2.5 2.5 0 1 1 10 5.5L12 8z"/>
+
+                            <path d="M12 8h4.5A2.5 2.5 0 1 0 14 5.5L12 8z"/>
+
+                        </svg>
+
+                    </div>
+
+                </section>
+
+
+                <!-- REWARD STATISTICS -->
+
+                <section class="stats-grid"
+                         aria-label="Fulfillment statistics">
+
+                    <article class="stat-card pending-stat">
+
+                        <span class="stat-label">
+
+                            Pending Rewards
+
+                        </span>
+
+                        <strong id="reward-pending-count"
+                                class="stat-value">—</strong>
+
+                        <span class="stat-description">
+
+                            Awaiting delivery
+
+                        </span>
+
+                    </article>
+
+                    <article class="stat-card fulfilled-stat">
+
+                        <span class="stat-label">
+
+                            Fulfilled Rewards
+
+                        </span>
+
+                        <strong id="reward-fulfilled-count"
+                                class="stat-value">—</strong>
+
+                        <span class="stat-description">
+
+                            Recorded as delivered
+
+                        </span>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <span class="stat-label">
+
+                            Outstanding Points
+
+                        </span>
+
+                        <strong id="reward-pending-points"
+                                class="stat-value">—</strong>
+
+                        <span class="stat-description">
+
+                            Points awaiting delivery
+
+                        </span>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <span class="stat-label">
+
+                            Outstanding Gift Cards
+
+                        </span>
+
+                        <strong id="reward-pending-gifts"
+                                class="stat-value">—</strong>
+
+                        <span class="stat-description">
+
+                            Gift card value awaiting delivery
+
+                        </span>
+
+                    </article>
+
+                </section>
+
+
+                <!-- REWARD MANAGEMENT TABLE -->
+
+                <section class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <h3>Reward Fulfillment Center</h3>
+
+                            <p>
+
+                                Review and manage recorded rewards.
+
+                            </p>
+
+                        </div>
+
+                        <div class="table-actions">
+
+                            <button id="rewards-refresh"
+                                    type="button"
+                                    class="secondary-button">
+
+                                Refresh
+
+                            </button>
+
+                            <button id="rewards-export"
+                                    type="button"
+                                    class="secondary-button">
+
+                                Export CSV
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- REWARD STATUS FILTERS -->
+
+                    <div class="filter-tabs"
+                         aria-label="Filter rewards by status">
+
+                        <button type="button"
+                                class="filter-tab active"
+                                data-reward-status="all"
+                                aria-pressed="true">
+
+                            All Rewards
+
+                            <span id="reward-tab-all"
+                                  class="tab-count">0</span>
+
+                        </button>
+
+                        <button type="button"
+                                class="filter-tab"
+                                data-reward-status="pending"
+                                aria-pressed="false">
+
+                            Pending
+
+                            <span id="reward-tab-pending"
+                                  class="tab-count">0</span>
+
+                        </button>
+
+                        <button type="button"
+                                class="filter-tab"
+                                data-reward-status="fulfilled"
+                                aria-pressed="false">
+
+                            Fulfilled
+
+                            <span id="reward-tab-fulfilled"
+                                  class="tab-count">0</span>
+
+                        </button>
+
+                        <button type="button"
+                                class="filter-tab"
+                                data-reward-status="bonus"
+                                aria-pressed="false">
+
+                            Bonus Spins
+
+                            <span id="reward-tab-bonus"
+                                  class="tab-count">0</span>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- REWARD SEARCH AND FILTERS -->
+
+                    <div class="filter-toolbar">
+
+                        <div class="filter-group search-group">
+
+                            <label for="reward-search">
+
+                                Search rewards
+
+                            </label>
+
+                            <input type="search"
+                                   id="reward-search"
+                                   class="filter-input"
+                                   placeholder="Search employee or reward..."
+                                   autocomplete="off">
+
+                        </div>
+
+                        <div class="filter-group">
+
+                            <label for="reward-type-filter">
+
+                                Reward type
+
+                            </label>
+
+                            <select id="reward-type-filter"
+                                    class="filter-select">
+
+                                <option value="all">
+
+                                    All reward types
+
+                                </option>
+
+                                <option value="points">
+
+                                    Points
+
+                                </option>
+
+                                <option value="gift">
+
+                                    Gift cards
+
+                                </option>
+
+                                <option value="bonus">
+
+                                    Bonus spins
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="filter-group">
+
+                            <label for="reward-date-from">
+
+                                From
+
+                            </label>
+
+                            <input type="date"
+                                   id="reward-date-from"
+                                   class="filter-input">
+
+                        </div>
+
+                        <div class="filter-group">
+
+                            <label for="reward-date-to">
+
+                                To
+
+                            </label>
+
+                            <input type="date"
+                                   id="reward-date-to"
+                                   class="filter-input">
+
+                        </div>
+
+                        <button id="reward-clear-filters"
+                                type="button"
+                                class="secondary-button clear-filters">
+
+                            Clear Filters
+
+                        </button>
+
+                    </div>
+
+                    <p id="reward-result-count"
+                       class="results-count"
+                       aria-live="polite">
+
+                        Awaiting rewards data...
+
+                    </p>
+
+                    <div class="table-wrapper">
+
+                        <table class="rewards-table fulfillment-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th scope="col">Employee</th>
+
+                                    <th scope="col">Reward</th>
+
+                                    <th scope="col">Spin Type</th>
+
+                                    <th scope="col">Awarded</th>
+
+                                    <th scope="col">Status</th>
+
+                                    <th scope="col">Fulfilled By</th>
+
+                                    <th scope="col">Fulfilled At</th>
+
+                                    <th scope="col">Action</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="all-rewards-table-body">
+
+                                <tr>
+
+                                    <td colspan="8">
+
+                                        <p class="empty-state">
+
+                                            Awaiting rewards data...
+
+                                        </p>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <div class="pagination">
+
+                        <span id="reward-page-info"
+                              class="pagination-info">
+
+                            Page 1 of 1
+
+                        </span>
+
+                        <div class="pagination-actions">
+
+                            <button id="reward-prev"
+                                    type="button"
+                                    class="secondary-button"
+                                    disabled>
+
+                                ← Previous
+
+                            </button>
+
+                            <button id="reward-next"
+                                    type="button"
+                                    class="secondary-button"
+                                    disabled>
+
+                                Next →
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <p class="data-note">
+
+                    Only mark a reward fulfilled after it has
+                    been delivered. Bonus spins do not require
+                    manual fulfillment.
+
+                </p>
+
+            </section>
+
+
+            <!-- =========================================
+                 08. REPORTS PAGE
+                 ========================================= -->
+
+            <section id="view-reports"
+                     class="dashboard-view"
+                     aria-label="Reports and analytics"
+                     hidden>
+
+                <section class="page-banner">
+
+                    <div>
+
+                        <span class="eyebrow">
+
+                            Performance Intelligence
+
+                        </span>
+
+                        <h2>Reports &amp; Analytics</h2>
+
+                        <p>
+
+                            Explore participation trends,
+                            reward expenditure and program performance.
+
+                        </p>
+
+                    </div>
+
+                    <div class="page-banner-icon"
+                         aria-hidden="true">
+
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                             width="36"
+                             height="36"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M3 3v18h18"/>
+
+                            <path d="M8 16v-3"/>
+
+                            <path d="M13 16V8"/>
+
+                            <path d="M18 16V5"/>
+
+                        </svg>
+
+                    </div>
+
+                </section>
+
+
+                <!-- REPORT DATE RANGE -->
+
+                <section class="dashboard-card report-filter-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <h3>Reporting Period</h3>
+
+                            <p>
+
+                                Choose a date range to analyze.
+
+                            </p>
+
+                        </div>
+
+                        <div class="table-actions">
+
+                            <button id="reports-refresh"
+                                    type="button"
+                                    class="secondary-button">
+
+                                Refresh
+
+                            </button>
+
+                            <button id="reports-export"
+                                    type="button"
+                                    class="secondary-button">
+
+                                Export Report
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="filter-toolbar">
+
+                        <div class="filter-group">
+
+                            <label for="report-period">
+
+                                Date range
+
+                            </label>
+
+                            <select id="report-period"
+                                    class="filter-select">
+
+                                <option value="7">
+
+                                    Last 7 days
+
+                                </option>
+
+                                <option value="30" selected>
+
+                                    Last 30 days
+
+                                </option>
+
+                                <option value="90">
+
+                                    Last 90 days
+
+                                </option>
+
+                                <option value="month">
+
+                                    This month
+
+                                </option>
+
+                                <option value="all">
+
+                                    All time
+
+                                </option>
+
+                                <option value="custom">
+
+                                    Custom date range
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="filter-group">
+
+                            <label for="report-date-from">
+
+                                Start date
+
+                            </label>
+
+                            <input type="date"
+                                   id="report-date-from"
+                                   class="filter-input">
+
+                        </div>
+
+                        <div class="filter-group">
+
+                            <label for="report-date-to">
+
+                                End date
+
+                            </label>
+
+                            <input type="date"
+                                   id="report-date-to"
+                                   class="filter-input">
+
+                        </div>
+
+                        <button id="apply-report-filters"
+                                type="button"
+                                class="secondary-button apply-filters">
+
+                            Apply Date Range
+
+                        </button>
+
+                    </div>
+
+                    <p id="report-period-label"
+                       class="results-count"
+                       aria-live="polite">
+
+                        Last 30 days
+
+                    </p>
+
+                </section>
+
+
+                <!-- REPORT STATISTICS -->
+
+                <section class="stats-grid"
+                         aria-label="Reporting statistics">
+
+                    <article class="stat-card">
+
+                        <span class="stat-label">
+
+                            Spins in Period
+
+                        </span>
+
+                        <strong id="report-total-spins"
+                                class="stat-value">—</strong>
+
+                        <span class="stat-description">
+
+                            Initial and bonus spins
+
+                        </span>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <span class="stat-label">
+
+                            Points Awarded
+
+                        </span>
+
+                        <strong id="report-total-points"
+                                class="stat-value">—</strong>
+
+                        <span class="stat-description">
+
+                            Points awarded in selected period
+
+                        </span>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <span class="stat-label">
+
+                            Gift Card Value
+
+                        </span>
+
+                        <strong id="report-total-gifts"
+                                class="stat-value">—</strong>
+
+                        <span class="stat-description">
+
+                            Gift cards awarded in selected period
+
+                        </span>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <span class="stat-label">
+
+                            Unique Participants
+
+                        </span>
+
+                        <strong id="report-total-employees"
+                                class="stat-value">—</strong>
+
+                        <span class="stat-description">
+
+                            Recorded names in selected period
+
+                        </span>
+
+                    </article>
+
+                </section>
+
+
+                <!-- REPORT ANALYTICS -->
+
+                <section class="analytics-grid">
+
+                    <article class="dashboard-card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <h3>Participation Trends</h3>
+
+                                <p>
+
+                                    Spin activity during
+                                    the selected period.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div id="report-engagement-chart"
+                             class="chart-container">
+
+                            <p class="empty-state">
+
+                                Awaiting report data...
+
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="dashboard-card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <h3>Prize Distribution</h3>
+
+                                <p>
+
+                                    Percentage of recorded spins
+                                    by reward type.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div id="report-distribution"
+                             class="distribution-container">
+
+                            <p class="empty-state">
+
+                                Awaiting report data...
+
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+
+                <!-- FULFILLMENT PERFORMANCE -->
+
+                <section class="analytics-grid">
+
+                    <article class="dashboard-card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <h3>Fulfillment Performance</h3>
+
+                                <p>
+
+                                    Current delivery status of
+                                    rewards awarded in this period.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="fulfillment-summary">
+
+                            <div class="completion-ring"
+                                 id="report-completion-ring">
+
+                                <div class="completion-ring-inner">
+
+                                    <strong id="report-fulfillment-rate">
+
+                                        —
+
+                                    </strong>
+
+                                    <span>Fulfilled</span>
+
+                                </div>
+
+                            </div>
+
+                            <div class="fulfillment-legend">
+
+                                <div class="legend-row">
+
+                                    <span class="legend-dot fulfilled-dot"></span>
+
+                                    <span>Fulfilled rewards</span>
+
+                                    <strong id="report-fulfilled-count">
+
+                                        —
+
+                                    </strong>
+
+                                </div>
+
+                                <div class="legend-row">
+
+                                    <span class="legend-dot pending-dot"></span>
+
+                                    <span>Pending rewards</span>
+
+                                    <strong id="report-pending-count">
+
+                                        —
+
+                                    </strong>
+
+                                </div>
+
+                                <div class="legend-row">
+
+                                    <span class="legend-dot bonus-dot"></span>
+
+                                    <span>Bonus spins awarded</span>
+
+                                    <strong id="report-bonus-count">
+
+                                        —
+
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <article class="dashboard-card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <h3>Reward Expenditure</h3>
+
+                                <p>
+
+                                    Awarded and outstanding
+                                    reward values.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="expenditure-list">
+
+                            <div class="expenditure-row">
+
+                                <span>Total points awarded</span>
+
+                                <strong id="report-points-awarded">
+
+                                    —
+
+                                </strong>
+
+                            </div>
+
+                            <div class="expenditure-row">
+
+                                <span>Points fulfilled</span>
+
+                                <strong id="report-points-fulfilled">
+
+                                    —
+
+                                </strong>
+
+                            </div>
+
+                            <div class="expenditure-row">
+
+                                <span>Outstanding points</span>
+
+                                <strong id="report-points-pending">
+
+                                    —
+
+                                </strong>
+
+                            </div>
+
+                            <div class="expenditure-row">
+
+                                <span>Gift card value awarded</span>
+
+                                <strong id="report-gifts-awarded">
+
+                                    —
+
+                                </strong>
+
+                            </div>
+
+                            <div class="expenditure-row">
+
+                                <span>Gift card value fulfilled</span>
+
+                                <strong id="report-gifts-fulfilled">
+
+                                    —
+
+                                </strong>
+
+                            </div>
+
+                            <div class="expenditure-row">
+
+                                <span>Outstanding gift card value</span>
+
+                                <strong id="report-gifts-pending">
+
+                                    —
+
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+
+                <!-- REPORT BREAKDOWN TABLE -->
+
+                <section class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <h3>Reward Breakdown</h3>
+
+                            <p>
+
+                                Detailed reward totals
+                                for the selected reporting period.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="table-wrapper">
+
+                        <table class="rewards-table report-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th scope="col">Reward</th>
+
+                                    <th scope="col">Quantity</th>
+
+                                    <th scope="col">Distribution</th>
+
+                                    <th scope="col">Points</th>
+
+                                    <th scope="col">Gift Card Value</th>
+
+                                    <th scope="col">Pending</th>
+
+                                    <th scope="col">Fulfilled</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="report-breakdown-body">
+
+                                <tr>
+
+                                    <td colspan="7">
+
+                                        <p class="empty-state">
+
+                                            Awaiting report data...
+
+                                        </p>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+                <p class="data-note">
+
+                    Reports use your browser's local time zone.
+                    Points are reported separately from monetary
+                    gift card values.
+
+                </p>
+
+            </section>
+
+
+            <!-- =========================================
+                 09. GLOBAL DASHBOARD MESSAGES
+                 ========================================= -->
+
+            <p id="dashboard-message"
+               class="dashboard-message"
+               role="status"
+               aria-live="polite"
+               hidden>
+
+            </p>
+
+            <footer class="dashboard-footer">
+
+                UNCUT GEMS · PRIVATE MANAGEMENT PORTAL · V3.3
+
+            </footer>
+
+        </main>
+
+    </section>
+
+
+    <!-- =================================================
+         10. INDIVIDUAL EMPLOYEE PROFILE DIALOG
+         ================================================= -->
+
+    <dialog id="employee-detail-dialog"
+            class="employee-dialog"
+            aria-labelledby="employee-detail-name">
+
+        <div class="dialog-header">
+
+            <div class="employee-profile-heading">
+
+                <div id="employee-detail-avatar"
+                     class="employee-detail-avatar"
+                     aria-hidden="true">
+
+                </div>
 
                 <div>
 
                     <span class="eyebrow">
 
-                        Employee Rewards Program
+                        Employee Reward Profile
 
                     </span>
 
-                    <h2 id="welcome-message">
+                    <h2 id="employee-detail-name">
 
-                        Welcome back.
+                        Employee
 
                     </h2>
 
-                    <p>
+                    <p id="employee-detail-meta">
 
-                        Your employee rewards performance,
-                        all in one place.
+                        Recorded participation history
 
                     </p>
 
                 </div>
 
-                <div class="connection-status">
+            </div>
 
-                    <span
-                        id="connection-indicator"
-                        class="status-dot"
-                    ></span>
+            <button id="close-employee-detail"
+                    type="button"
+                    class="dialog-close"
+                    aria-label="Close employee profile">
 
-                    <span id="connection-label">
+                ×
 
-                        Connecting...
+            </button>
 
-                    </span>
+        </div>
 
-                </div>
+        <div class="dialog-body">
 
-            </section>
-
-
-
-            <!-- KEY PERFORMANCE INDICATORS -->
-
-            <section
-                class="stats-grid"
-                aria-label="Rewards statistics"
-            >
+            <section class="employee-detail-stats"
+                     aria-label="Individual employee statistics">
 
                 <article class="stat-card">
 
@@ -579,19 +2284,10 @@
 
                     </span>
 
-                    <strong
-                        id="total-spins"
-                        class="stat-value"
-                    >—</strong>
-
-                    <span class="stat-description">
-
-                        Recorded wheel spins
-
-                    </span>
+                    <strong id="detail-total-spins"
+                            class="stat-value">—</strong>
 
                 </article>
-
 
                 <article class="stat-card">
 
@@ -601,185 +2297,64 @@
 
                     </span>
 
-                    <strong
-                        id="total-points"
-                        class="stat-value"
-                    >—</strong>
-
-                    <span class="stat-description">
-
-                        Total reward points
-
-                    </span>
+                    <strong id="detail-total-points"
+                            class="stat-value">—</strong>
 
                 </article>
-
 
                 <article class="stat-card">
 
                     <span class="stat-label">
 
-                        Gift Cards Awarded
+                        Gift Card Value
 
                     </span>
 
-                    <strong
-                        id="total-gift-cards"
-                        class="stat-value"
-                    >—</strong>
-
-                    <span class="stat-description">
-
-                        Total gift card value
-
-                    </span>
+                    <strong id="detail-total-gifts"
+                            class="stat-value">—</strong>
 
                 </article>
-
 
                 <article class="stat-card">
 
                     <span class="stat-label">
 
-                        Unique Employee Names
+                        Pending Rewards
 
                     </span>
 
-                    <strong
-                        id="total-employees"
-                        class="stat-value"
-                    >—</strong>
-
-                    <span class="stat-description">
-
-                        Recorded participant names
-
-                    </span>
+                    <strong id="detail-pending-count"
+                            class="stat-value">—</strong>
 
                 </article>
 
             </section>
 
-
-
-            <!-- ANALYTICS -->
-
-            <section class="analytics-grid">
-
-
-                <!-- ENGAGEMENT CHART -->
-
-                <article class="dashboard-card">
-
-                    <div class="card-header">
-
-                        <div>
-
-                            <h3>Employee Engagement</h3>
-
-                            <p>Recorded spin activity</p>
-
-                        </div>
-
-                    </div>
-
-                    <div
-                        id="engagement-chart"
-                        class="chart-container"
-                    >
-
-                        <p class="empty-state">
-
-                            Awaiting rewards data...
-
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- REWARD DISTRIBUTION -->
-
-                <article class="dashboard-card">
-
-                    <div class="card-header">
-
-                        <div>
-
-                            <h3>Reward Distribution</h3>
-
-                            <p>Breakdown of awarded rewards</p>
-
-                        </div>
-
-                    </div>
-
-                    <div
-                        id="reward-distribution"
-                        class="distribution-container"
-                    >
-
-                        <p class="empty-state">
-
-                            Awaiting rewards data...
-
-                        </p>
-
-                    </div>
-
-                </article>
-
-            </section>
-
-
-
-            <!-- RECENT REWARDS TABLE -->
-
-            <section class="dashboard-card rewards-card">
+            <section class="employee-history">
 
                 <div class="card-header">
 
                     <div>
 
-                        <h3>Recent Rewards</h3>
+                        <h3>Reward History</h3>
 
                         <p>
 
-                            Latest recorded employee spins
+                            All recorded spins for this participant.
 
                         </p>
 
                     </div>
 
-                    <div class="table-actions">
-
-                        <button
-                            id="refresh-data"
+                    <button id="employee-detail-export"
                             type="button"
-                            class="secondary-button"
-                            disabled
-                        >
+                            class="secondary-button">
 
-                            Refresh
+                        Export History
 
-                        </button>
-
-                        <button
-                            id="export-csv"
-                            type="button"
-                            class="secondary-button"
-                            disabled
-                        >
-
-                            Export CSV
-
-                        </button>
-
-                    </div>
+                    </button>
 
                 </div>
-
 
                 <div class="table-wrapper">
 
@@ -789,8 +2364,6 @@
 
                             <tr>
 
-                                <th scope="col">Employee</th>
-
                                 <th scope="col">Reward</th>
 
                                 <th scope="col">Spin Type</th>
@@ -799,21 +2372,19 @@
 
                                 <th scope="col">Status</th>
 
-                                <th scope="col">Action</th>
-
                             </tr>
 
                         </thead>
 
-                        <tbody id="rewards-table-body">
+                        <tbody id="employee-detail-history">
 
                             <tr>
 
-                                <td colspan="6">
+                                <td colspan="4">
 
                                     <p class="empty-state">
 
-                                        Awaiting rewards data...
+                                        No employee selected.
 
                                     </p>
 
@@ -829,31 +2400,27 @@
 
             </section>
 
+        </div>
+
+        <div class="dialog-footer">
+
+            <button id="employee-detail-close-bottom"
+                    type="button"
+                    class="secondary-button">
+
+                Close Profile
+
+            </button>
+
+        </div>
+
+    </dialog>
 
 
-            <!-- DASHBOARD STATUS -->
-
-            <p
-                id="dashboard-message"
-                class="dashboard-message"
-                role="status"
-                aria-live="polite"
-                hidden
-            ></p>
-
-
-
-            <!-- DASHBOARD FOOTER -->
-
-            <footer class="dashboard-footer">
-
-                UNCUT GEMS · PRIVATE MANAGEMENT PORTAL
-
-            </footer>
-
-        </main>
-
-    </section>
+    <!-- =================================================
+         END OF UNCUT GEMS
+         PREMIUM MANAGEMENT EDITION v3.3
+         ================================================= -->
 
 </body>
 

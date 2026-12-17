@@ -2521,3 +2521,2236 @@ a {
    END OF UNCUT GEMS
    PREMIUM MANAGEMENT EDITION v3.2
    ========================================================= */
+
+/* =========================================================
+   UNCUT GEMS
+   PREMIUM MANAGEMENT EDITION v3.3
+   Advanced Management Dashboard Extension
+   ========================================================= */
+
+
+/* =========================================================
+   41. MANAGEMENT VIEW CONTAINERS
+   ========================================================= */
+
+.dashboard-view {
+
+    width: 100%;
+    min-width: 0;
+
+}
+
+.dashboard-view > .dashboard-card {
+
+    margin-bottom: 26px;
+
+}
+
+.dashboard-view:not([hidden]) {
+
+    animation: view-enter 240ms ease-out;
+
+}
+
+@keyframes view-enter {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(5px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* =========================================================
+   42. PREMIUM PAGE BANNERS
+   ========================================================= */
+
+.page-banner {
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 24px;
+
+    min-height: 160px;
+
+    margin-bottom: 26px;
+    padding: 30px;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        110deg,
+        #20569A 0%,
+        #142F58 65%,
+        #101C2D 100%
+    );
+
+    border: 1px solid #405C7D;
+    border-radius: var(--radius);
+
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.15);
+
+}
+
+.page-banner::before {
+
+    position: absolute;
+
+    top: -100px;
+    right: -60px;
+
+    width: 260px;
+    height: 260px;
+
+    border: 1px solid rgba(196, 213, 231, 0.08);
+
+    transform: rotate(45deg);
+
+    content: "";
+
+    pointer-events: none;
+
+}
+
+.page-banner::after {
+
+    position: absolute;
+
+    right: 20px;
+    bottom: -170px;
+
+    width: 260px;
+    height: 260px;
+
+    border: 1px solid rgba(196, 213, 231, 0.06);
+
+    transform: rotate(45deg);
+
+    content: "";
+
+    pointer-events: none;
+
+}
+
+.page-banner > div {
+
+    position: relative;
+    z-index: 1;
+
+}
+
+.page-banner .eyebrow {
+
+    margin-bottom: 12px;
+
+}
+
+.page-banner h2 {
+
+    margin: 0 0 10px;
+
+    color: var(--text-primary);
+
+    font-size: 30px;
+    font-weight: 800;
+
+    letter-spacing: -1px;
+    line-height: 1.3;
+
+}
+
+.page-banner p {
+
+    max-width: 580px;
+
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 13px;
+    line-height: 1.8;
+
+}
+
+
+/* =========================================================
+   43. PAGE BANNER ICONS
+   ========================================================= */
+
+.page-banner-icon {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 84px;
+    height: 84px;
+
+    background: rgba(10, 18, 33, 0.35);
+
+    border: 1px solid rgba(196, 213, 231, 0.25);
+    border-radius: 22px;
+
+    color: var(--accent-light);
+
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.05),
+        0 0 25px rgba(56, 189, 248, 0.06);
+
+}
+
+
+/* =========================================================
+   44. SPECIALIZED STATISTIC CARDS
+   ========================================================= */
+
+.stat-card.pending-stat::before {
+
+    background: var(--warning);
+
+}
+
+.stat-card.pending-stat .stat-value {
+
+    color: #FFD078;
+
+}
+
+.stat-card.fulfilled-stat::before {
+
+    background: var(--success);
+
+}
+
+.stat-card.fulfilled-stat .stat-value {
+
+    color: #79E9AD;
+
+}
+
+
+/* =========================================================
+   45. FILTER TOOLBAR
+   ========================================================= */
+
+.filter-toolbar {
+
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+
+    gap: 16px;
+
+    margin-bottom: 20px;
+    padding: 18px;
+
+    background: var(--midnight);
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+}
+
+.filter-group {
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1 1 140px;
+
+    min-width: 0;
+
+    gap: 8px;
+
+}
+
+.filter-group.search-group {
+
+    flex: 2 1 240px;
+
+}
+
+.filter-group label {
+
+    color: var(--platinum);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 0.2px;
+
+}
+
+
+/* =========================================================
+   46. FILTER INPUTS
+   ========================================================= */
+
+.filter-input,
+.filter-select {
+
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+
+    padding: 11px 13px;
+
+    background: var(--input);
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    outline: none;
+
+    color: var(--text-primary);
+
+    font-family: var(--font-family);
+    font-size: 12px;
+    font-weight: 500;
+
+    transition:
+        border-color 180ms ease,
+        box-shadow 180ms ease;
+
+}
+
+.filter-input::placeholder {
+
+    color: var(--text-muted);
+
+}
+
+.filter-input:hover,
+.filter-select:hover {
+
+    border-color: #506B89;
+
+}
+
+.filter-input:focus,
+.filter-select:focus {
+
+    border-color: var(--accent);
+
+    box-shadow:
+        0 0 0 3px rgba(56, 189, 248, 0.10);
+
+}
+
+.filter-input:disabled,
+.filter-select:disabled {
+
+    opacity: 0.5;
+
+    cursor: not-allowed;
+
+}
+
+.filter-input[type="date"] {
+
+    color-scheme: dark;
+
+}
+
+.filter-input::-webkit-calendar-picker-indicator {
+
+    opacity: 0.7;
+
+    cursor: pointer;
+
+}
+
+.filter-input::-webkit-calendar-picker-indicator:hover {
+
+    opacity: 1;
+
+}
+
+
+/* =========================================================
+   47. PREMIUM SELECT MENUS
+   ========================================================= */
+
+.filter-select {
+
+    appearance: none;
+
+    padding-right: 34px;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2394A3B8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+
+    cursor: pointer;
+
+}
+
+.filter-select option {
+
+    background: var(--panel);
+
+    color: var(--text-primary);
+
+}
+
+
+/* =========================================================
+   48. EMPLOYEE SEARCH FIELD
+   ========================================================= */
+
+.search-wrapper {
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+
+}
+
+.search-wrapper > svg {
+
+    position: absolute;
+
+    left: 13px;
+
+    flex-shrink: 0;
+
+    color: var(--text-muted);
+
+    pointer-events: none;
+
+}
+
+.search-wrapper .filter-input {
+
+    padding-left: 42px;
+
+}
+
+.search-wrapper:focus-within > svg {
+
+    color: var(--accent-light);
+
+}
+
+input[type="search"]::-webkit-search-cancel-button {
+
+    cursor: pointer;
+
+}
+
+
+/* =========================================================
+   49. FILTER ACTION BUTTONS
+   ========================================================= */
+
+.clear-filters,
+.apply-filters {
+
+    flex-shrink: 0;
+
+    min-height: 44px;
+
+    padding: 11px 16px;
+
+}
+
+.apply-filters {
+
+    background: rgba(56, 189, 248, 0.08);
+
+    border-color: rgba(56, 189, 248, 0.35);
+
+    color: var(--accent-light);
+
+}
+
+.apply-filters:hover:not(:disabled) {
+
+    background: rgba(56, 189, 248, 0.15);
+
+}
+
+
+/* =========================================================
+   50. REWARD STATUS FILTER TABS
+   ========================================================= */
+
+.filter-tabs {
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-bottom: 20px;
+    padding-bottom: 18px;
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+.filter-tab {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    min-height: 40px;
+
+    padding: 10px 14px;
+
+    background: transparent;
+
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    color: var(--text-muted);
+
+    font-size: 12px;
+    font-weight: 700;
+
+    transition:
+        color 180ms ease,
+        background 180ms ease,
+        border-color 180ms ease;
+
+}
+
+.filter-tab:hover:not(:disabled) {
+
+    background: rgba(56, 189, 248, 0.05);
+
+    color: var(--text-primary);
+
+}
+
+.filter-tab.active {
+
+    background: rgba(56, 189, 248, 0.10);
+
+    border-color: rgba(56, 189, 248, 0.25);
+
+    color: var(--accent-light);
+
+}
+
+
+/* =========================================================
+   51. FILTER TAB COUNTERS
+   ========================================================= */
+
+.tab-count {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 24px;
+    min-height: 22px;
+
+    padding: 3px 7px;
+
+    background: rgba(148, 163, 184, 0.10);
+
+    border-radius: 6px;
+
+    color: var(--text-muted);
+
+    font-size: 10px;
+    font-weight: 800;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+.filter-tab.active .tab-count {
+
+    background: rgba(56, 189, 248, 0.15);
+
+    color: var(--accent-light);
+
+}
+
+.filter-tab[data-reward-status="pending"] .tab-count {
+
+    background: rgba(255, 178, 28, 0.10);
+
+    color: #FFD078;
+
+}
+
+.filter-tab[data-reward-status="fulfilled"] .tab-count {
+
+    background: rgba(32, 212, 119, 0.10);
+
+    color: #79E9AD;
+
+}
+
+.filter-tab[data-reward-status="bonus"] .tab-count {
+
+    background: rgba(121, 85, 255, 0.12);
+
+    color: #C0AEFF;
+
+}
+
+
+/* =========================================================
+   52. RESULT COUNTERS
+   ========================================================= */
+
+.results-count {
+
+    margin: 0 0 16px;
+
+    color: var(--text-muted);
+
+    font-size: 11px;
+    font-weight: 500;
+
+    line-height: 1.7;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+.results-count strong {
+
+    color: var(--platinum);
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   53. EMPLOYEE DIRECTORY TABLE
+   ========================================================= */
+
+.employee-table {
+
+    min-width: 850px;
+
+}
+
+.employee-table td {
+
+    padding-top: 18px;
+    padding-bottom: 18px;
+
+}
+
+.employee-table td:nth-child(2),
+.employee-table td:nth-child(3),
+.employee-table td:nth-child(4),
+.employee-table td:nth-child(5) {
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+.employee-table td:nth-child(3) {
+
+    color: var(--accent-light);
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   54. EMPLOYEE TABLE PROFILE COMPONENTS
+   ========================================================= */
+
+.employee-cell {
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    min-width: 170px;
+
+}
+
+.employee-avatar {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 38px;
+    height: 38px;
+
+    background: linear-gradient(
+        135deg,
+        #20569A,
+        #142F58
+    );
+
+    border: 1px solid #4777AA;
+    border-radius: 50%;
+
+    color: var(--accent-light);
+
+    font-size: 12px;
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+}
+
+.employee-identity {
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    gap: 5px;
+
+}
+
+.employee-name {
+
+    color: var(--text-primary);
+
+    font-size: 12px;
+    font-weight: 700;
+
+    overflow-wrap: anywhere;
+
+}
+
+.employee-meta {
+
+    color: var(--text-muted);
+
+    font-size: 10px;
+    font-weight: 500;
+
+}
+
+.employee-name-button {
+
+    padding: 0;
+
+    background: transparent;
+
+    border: none;
+
+    color: var(--text-primary);
+
+    font-size: 12px;
+    font-weight: 700;
+
+    text-align: left;
+
+    overflow-wrap: anywhere;
+
+}
+
+.employee-name-button:hover {
+
+    color: var(--accent-light);
+
+    text-decoration: underline;
+
+}
+
+
+/* =========================================================
+   55. VIEW EMPLOYEE PROFILE BUTTON
+   ========================================================= */
+
+.view-profile-button {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+
+    padding: 8px 12px;
+
+    background: rgba(56, 189, 248, 0.06);
+
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 7px;
+
+    color: var(--accent-light);
+
+    font-size: 10px;
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    transition:
+        background 180ms ease,
+        border-color 180ms ease;
+
+}
+
+.view-profile-button:hover:not(:disabled) {
+
+    background: rgba(56, 189, 248, 0.14);
+
+    border-color: var(--accent);
+
+}
+
+
+/* =========================================================
+   56. PENDING REWARD INDICATORS
+   ========================================================= */
+
+.pending-count {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 28px;
+
+    padding: 5px 9px;
+
+    background: rgba(255, 178, 28, 0.10);
+
+    border: 1px solid rgba(255, 178, 28, 0.18);
+    border-radius: 6px;
+
+    color: #FFD078;
+
+    font-size: 11px;
+    font-weight: 700;
+
+}
+
+.pending-count.zero {
+
+    background: transparent;
+
+    border-color: transparent;
+
+    color: var(--text-muted);
+
+}
+
+
+/* =========================================================
+   57. REWARD FULFILLMENT TABLE
+   ========================================================= */
+
+.fulfillment-table {
+
+    min-width: 1100px;
+
+}
+
+.fulfillment-table td {
+
+    font-size: 11px;
+
+}
+
+.fulfillment-table td:nth-child(4),
+.fulfillment-table td:nth-child(7) {
+
+    white-space: nowrap;
+
+}
+
+.fulfillment-table td:nth-child(6) {
+
+    color: var(--platinum);
+
+}
+
+.fulfillment-table .fulfill-button {
+
+    min-height: 32px;
+
+}
+
+
+/* =========================================================
+   58. REWARD TYPE INDICATORS
+   ========================================================= */
+
+.reward-type {
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+}
+
+.reward-dot {
+
+    display: inline-block;
+
+    flex-shrink: 0;
+
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: var(--accent);
+
+}
+
+.reward-dot.points {
+
+    background: #B04DFA;
+
+}
+
+.reward-dot.gift {
+
+    background: #248BFF;
+
+}
+
+.reward-dot.bonus {
+
+    background: #7955FF;
+
+}
+
+
+/* =========================================================
+   59. TABLE PAGINATION
+   ========================================================= */
+
+.pagination {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 16px;
+
+    margin-top: 20px;
+    padding-top: 20px;
+
+    border-top: 1px solid var(--border);
+
+}
+
+.pagination-info {
+
+    color: var(--text-muted);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+.pagination-actions {
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+.pagination-actions .secondary-button {
+
+    min-width: 92px;
+
+}
+
+.pagination-actions .secondary-button:disabled {
+
+    opacity: 0.35;
+
+}
+
+
+/* =========================================================
+   60. REPORT FILTER CARD
+   ========================================================= */
+
+.report-filter-card {
+
+    margin-bottom: 26px;
+
+}
+
+.report-filter-card .filter-toolbar {
+
+    margin-bottom: 14px;
+
+}
+
+.report-filter-card .results-count {
+
+    margin-bottom: 0;
+
+    color: var(--accent-light);
+
+    font-weight: 600;
+
+}
+
+#reports-export,
+#employees-export,
+#rewards-export,
+#employee-detail-export {
+
+    border-color: rgba(56, 189, 248, 0.35);
+
+    color: var(--accent-light);
+
+}
+
+
+/* =========================================================
+   61. REPORT ANALYTICS
+   ========================================================= */
+
+#report-engagement-chart {
+
+    min-height: 240px;
+
+}
+
+#report-distribution {
+
+    min-height: 240px;
+
+}
+
+.report-table {
+
+    min-width: 780px;
+
+}
+
+.report-table td:not(:first-child) {
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+.report-table td:nth-child(3) {
+
+    color: var(--accent-light);
+
+}
+
+.report-table td:nth-child(6) {
+
+    color: #FFD078;
+
+}
+
+.report-table td:nth-child(7) {
+
+    color: #79E9AD;
+
+}
+
+
+/* =========================================================
+   62. FULFILLMENT PERFORMANCE SUMMARY
+   ========================================================= */
+
+.fulfillment-summary {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 28px;
+
+    min-height: 220px;
+
+    padding: 12px 0;
+
+}
+
+
+/* =========================================================
+   63. FULFILLMENT COMPLETION RING
+
+   JavaScript will update --completion dynamically.
+   ========================================================= */
+
+.completion-ring {
+
+    --completion: 0%;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 154px;
+    height: 154px;
+
+    padding: 12px;
+
+    background: conic-gradient(
+        var(--success) 0%,
+        var(--success) var(--completion),
+        #34465C var(--completion),
+        #34465C 100%
+    );
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 24px rgba(32, 212, 119, 0.06);
+
+}
+
+.completion-ring-inner {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    width: 100%;
+    height: 100%;
+
+    background: var(--panel);
+
+    border-radius: 50%;
+
+}
+
+.completion-ring-inner strong {
+
+    color: var(--text-primary);
+
+    font-size: 30px;
+    font-weight: 800;
+
+    letter-spacing: -1px;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+.completion-ring-inner span {
+
+    color: var(--text-muted);
+
+    font-size: 10px;
+    font-weight: 600;
+
+}
+
+
+/* =========================================================
+   64. FULFILLMENT LEGEND
+   ========================================================= */
+
+.fulfillment-legend {
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1 1 170px;
+
+    gap: 20px;
+
+    max-width: 300px;
+
+}
+
+.legend-row {
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    color: var(--text-secondary);
+
+    font-size: 11px;
+
+}
+
+.legend-row strong {
+
+    margin-left: auto;
+
+    color: var(--text-primary);
+
+    font-size: 13px;
+    font-weight: 800;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+.legend-dot {
+
+    display: inline-block;
+
+    flex-shrink: 0;
+
+    width: 9px;
+    height: 9px;
+
+    border-radius: 50%;
+
+}
+
+.fulfilled-dot {
+
+    background: var(--success);
+
+}
+
+.pending-dot {
+
+    background: var(--warning);
+
+}
+
+.bonus-dot {
+
+    background: #7955FF;
+
+}
+
+
+/* =========================================================
+   65. REWARD EXPENDITURE SUMMARY
+   ========================================================= */
+
+.expenditure-list {
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 220px;
+
+}
+
+.expenditure-row {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 14px 0;
+
+    border-bottom: 1px solid rgba(52, 70, 92, 0.65);
+
+}
+
+.expenditure-row:last-child {
+
+    border-bottom: none;
+
+}
+
+.expenditure-row span {
+
+    color: var(--text-muted);
+
+    font-size: 11px;
+    line-height: 1.6;
+
+}
+
+.expenditure-row strong {
+
+    flex-shrink: 0;
+
+    color: var(--text-primary);
+
+    font-size: 14px;
+    font-weight: 800;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+#report-points-fulfilled,
+#report-gifts-fulfilled {
+
+    color: #79E9AD;
+
+}
+
+#report-points-pending,
+#report-gifts-pending {
+
+    color: #FFD078;
+
+}
+
+
+/* =========================================================
+   66. DATA TRANSPARENCY NOTES
+   ========================================================= */
+
+.data-note {
+
+    margin: 0 0 26px;
+
+    padding: 14px 16px;
+
+    background: rgba(148, 163, 184, 0.04);
+
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    border-radius: 9px;
+
+    color: var(--text-muted);
+
+    font-size: 11px;
+    line-height: 1.8;
+
+}
+
+
+/* =========================================================
+   67. EMPLOYEE PROFILE DIALOG
+   ========================================================= */
+
+.employee-dialog {
+
+    position: fixed;
+
+    width: min(960px, calc(100% - 40px));
+    max-width: 960px;
+
+    max-height: calc(100vh - 64px);
+    max-height: calc(100dvh - 64px);
+
+    margin: auto;
+    padding: 0;
+
+    overflow: auto;
+
+    background: var(--panel);
+
+    border: 1px solid #405C7D;
+    border-radius: 22px;
+
+    color: var(--text-primary);
+
+    box-shadow:
+        0 30px 100px rgba(0, 0, 0, 0.55),
+        0 0 50px rgba(56, 189, 248, 0.05);
+
+}
+
+.employee-dialog:not([open]) {
+
+    display: none;
+
+}
+
+.employee-dialog[open] {
+
+    animation: dialog-enter 200ms ease-out;
+
+}
+
+.employee-dialog::backdrop {
+
+    background: rgba(4, 9, 18, 0.78);
+
+    backdrop-filter: blur(5px);
+
+}
+
+body:has(.employee-dialog[open]) {
+
+    overflow: hidden;
+
+}
+
+@keyframes dialog-enter {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(12px) scale(0.985);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0) scale(1);
+
+    }
+
+}
+
+
+/* =========================================================
+   68. EMPLOYEE PROFILE HEADER
+   ========================================================= */
+
+.dialog-header {
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 28px;
+
+    background: linear-gradient(
+        110deg,
+        #20569A 0%,
+        #142F58 65%,
+        #152031 100%
+    );
+
+    border-bottom: 1px solid #405C7D;
+
+}
+
+.employee-profile-heading {
+
+    display: flex;
+    align-items: center;
+
+    min-width: 0;
+
+    gap: 18px;
+
+}
+
+.employee-profile-heading > div:last-child {
+
+    min-width: 0;
+
+}
+
+.employee-profile-heading .eyebrow {
+
+    margin-bottom: 9px;
+
+    font-size: 9px;
+
+}
+
+.employee-profile-heading h2 {
+
+    margin: 0 0 7px;
+
+    font-size: 26px;
+    font-weight: 800;
+
+    letter-spacing: -0.8px;
+
+    overflow-wrap: anywhere;
+
+}
+
+.employee-profile-heading p {
+
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 11px;
+    line-height: 1.7;
+
+}
+
+
+/* =========================================================
+   69. LARGE EMPLOYEE PROFILE AVATAR
+   ========================================================= */
+
+.employee-detail-avatar {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 66px;
+    height: 66px;
+
+    background: rgba(10, 18, 33, 0.45);
+
+    border: 1px solid rgba(196, 213, 231, 0.35);
+    border-radius: 50%;
+
+    color: var(--accent-light);
+
+    font-size: 22px;
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    box-shadow:
+        0 0 25px rgba(56, 189, 248, 0.08);
+
+}
+
+
+/* =========================================================
+   70. DIALOG CLOSE BUTTON
+   ========================================================= */
+
+.dialog-close {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 34px;
+    height: 34px;
+
+    padding: 0;
+
+    background: rgba(10, 18, 33, 0.30);
+
+    border: 1px solid rgba(196, 213, 231, 0.20);
+    border-radius: 8px;
+
+    color: var(--platinum);
+
+    font-size: 25px;
+    font-weight: 400;
+
+    line-height: 1;
+
+    transition:
+        background 180ms ease,
+        color 180ms ease;
+
+}
+
+.dialog-close:hover {
+
+    background: rgba(255, 54, 93, 0.12);
+
+    color: #FF9BAE;
+
+}
+
+
+/* =========================================================
+   71. EMPLOYEE PROFILE BODY
+   ========================================================= */
+
+.dialog-body {
+
+    padding: 28px;
+
+}
+
+.employee-detail-stats {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 14px;
+
+    margin-bottom: 28px;
+
+}
+
+.employee-detail-stats .stat-card {
+
+    padding: 20px;
+
+    background: #101C2D;
+
+}
+
+.employee-detail-stats .stat-value {
+
+    font-size: 27px;
+
+}
+
+.employee-detail-stats .stat-card:nth-child(4)::before {
+
+    background: var(--warning);
+
+}
+
+.employee-detail-stats .stat-card:nth-child(4) .stat-value {
+
+    color: #FFD078;
+
+}
+
+
+/* =========================================================
+   72. INDIVIDUAL EMPLOYEE REWARD HISTORY
+   ========================================================= */
+
+.employee-history {
+
+    min-width: 0;
+
+    padding: 22px;
+
+    background: var(--midnight);
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+}
+
+.employee-history .card-header {
+
+    margin-bottom: 18px;
+
+}
+
+.employee-history .rewards-table {
+
+    min-width: 560px;
+
+}
+
+.employee-history .rewards-table thead {
+
+    background: #152031;
+
+}
+
+.employee-history .rewards-table td {
+
+    font-size: 11px;
+
+}
+
+.employee-history .rewards-table td:first-child {
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   73. EMPLOYEE PROFILE FOOTER
+   ========================================================= */
+
+.dialog-footer {
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    padding: 18px 28px;
+
+    background: #101C2D;
+
+    border-top: 1px solid var(--border);
+
+}
+
+.dialog-footer .secondary-button {
+
+    min-height: 40px;
+
+    padding: 10px 18px;
+
+}
+
+
+/* =========================================================
+   74. DASHBOARD MESSAGE VISIBILITY
+   ========================================================= */
+
+.dashboard-message {
+
+    overflow-wrap: anywhere;
+
+}
+
+.dashboard-message:not([hidden]) {
+
+    animation: view-enter 180ms ease-out;
+
+}
+
+
+/* =========================================================
+   75. DESKTOP RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1250px) {
+
+    .page-banner {
+
+        padding: 26px;
+
+    }
+
+    .page-banner h2 {
+
+        font-size: 28px;
+
+    }
+
+    .filter-toolbar {
+
+        gap: 12px;
+
+    }
+
+    .filter-group {
+
+        flex-basis: 160px;
+
+    }
+
+    .filter-group.search-group {
+
+        flex-basis: 220px;
+
+    }
+
+    .employee-detail-stats {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+/* =========================================================
+   76. TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .page-banner {
+
+        min-height: 140px;
+
+        padding: 24px;
+
+    }
+
+    .page-banner h2 {
+
+        font-size: 25px;
+
+    }
+
+    .page-banner-icon {
+
+        width: 66px;
+        height: 66px;
+
+        border-radius: 17px;
+
+    }
+
+    .page-banner-icon svg {
+
+        width: 28px;
+        height: 28px;
+
+    }
+
+    .filter-toolbar {
+
+        padding: 14px;
+
+    }
+
+    .filter-group {
+
+        flex-basis: 140px;
+
+    }
+
+    .filter-group.search-group {
+
+        flex-basis: 100%;
+
+    }
+
+    .filter-tab {
+
+        padding: 9px 11px;
+
+        font-size: 11px;
+
+    }
+
+    .employee-dialog {
+
+        width: calc(100% - 32px);
+
+    }
+
+    .dialog-header,
+    .dialog-body {
+
+        padding: 24px;
+
+    }
+
+    .dialog-footer {
+
+        padding: 18px 24px;
+
+    }
+
+}
+
+
+/* =========================================================
+   77. MOBILE RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    .page-banner {
+
+        min-height: auto;
+
+        gap: 16px;
+
+        padding: 22px;
+
+    }
+
+    .page-banner h2 {
+
+        font-size: 23px;
+
+    }
+
+    .page-banner p {
+
+        font-size: 12px;
+
+    }
+
+    .page-banner .eyebrow {
+
+        font-size: 9px;
+
+        letter-spacing: 1.4px;
+
+    }
+
+    .page-banner-icon {
+
+        width: 52px;
+        height: 52px;
+
+        border-radius: 13px;
+
+    }
+
+    .page-banner-icon svg {
+
+        width: 24px;
+        height: 24px;
+
+    }
+
+    .filter-toolbar {
+
+        gap: 12px;
+
+        padding: 12px;
+
+    }
+
+    .filter-group {
+
+        flex-basis: 120px;
+
+    }
+
+    .filter-group.search-group {
+
+        flex-basis: 100%;
+
+    }
+
+    .filter-input,
+    .filter-select {
+
+        font-size: 16px;
+
+    }
+
+    .filter-input::placeholder {
+
+        font-size: 12px;
+
+    }
+
+    .clear-filters,
+    .apply-filters {
+
+        flex: 1 1 100%;
+
+    }
+
+    .filter-tabs {
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 8px;
+
+    }
+
+    .filter-tab {
+
+        justify-content: space-between;
+
+        padding: 10px;
+
+        font-size: 10px;
+
+    }
+
+    .pagination {
+
+        gap: 12px;
+
+    }
+
+    .pagination-actions {
+
+        gap: 8px;
+
+    }
+
+    .pagination-actions .secondary-button {
+
+        min-width: auto;
+
+        padding: 9px 11px;
+
+    }
+
+    .fulfillment-summary {
+
+        gap: 22px;
+
+    }
+
+    .completion-ring {
+
+        width: 136px;
+        height: 136px;
+
+        padding: 10px;
+
+    }
+
+    .completion-ring-inner strong {
+
+        font-size: 26px;
+
+    }
+
+    .fulfillment-legend {
+
+        gap: 16px;
+
+    }
+
+    .employee-dialog {
+
+        width: calc(100% - 24px);
+
+        max-height: calc(100vh - 32px);
+        max-height: calc(100dvh - 32px);
+
+        border-radius: 16px;
+
+    }
+
+    .dialog-header {
+
+        padding: 20px;
+
+    }
+
+    .dialog-body {
+
+        padding: 16px;
+
+    }
+
+    .dialog-footer {
+
+        padding: 16px;
+
+    }
+
+    .employee-profile-heading {
+
+        gap: 12px;
+
+    }
+
+    .employee-detail-avatar {
+
+        width: 48px;
+        height: 48px;
+
+        font-size: 17px;
+
+    }
+
+    .employee-profile-heading h2 {
+
+        font-size: 21px;
+
+    }
+
+    .employee-profile-heading .eyebrow {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .employee-profile-heading p {
+
+        font-size: 10px;
+
+    }
+
+    .employee-detail-stats {
+
+        gap: 10px;
+
+        margin-bottom: 20px;
+
+    }
+
+    .employee-detail-stats .stat-card {
+
+        padding: 15px;
+
+    }
+
+    .employee-detail-stats .stat-value {
+
+        font-size: 24px;
+
+    }
+
+    .employee-history {
+
+        padding: 14px;
+
+    }
+
+    .data-note {
+
+        font-size: 10px;
+
+    }
+
+}
+
+
+/* =========================================================
+   78. SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+    .page-banner {
+
+        padding: 18px;
+
+    }
+
+    .page-banner h2 {
+
+        font-size: 21px;
+
+    }
+
+    .page-banner-icon {
+
+        display: none;
+
+    }
+
+    .filter-group {
+
+        flex-basis: 100%;
+
+    }
+
+    .filter-tab {
+
+        padding: 8px;
+
+    }
+
+    .tab-count {
+
+        min-width: 20px;
+
+        padding: 3px 5px;
+
+    }
+
+    .pagination {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+    .pagination-info {
+
+        text-align: center;
+
+    }
+
+    .pagination-actions {
+
+        justify-content: center;
+
+    }
+
+    .employee-detail-stats .stat-value {
+
+        font-size: 21px;
+
+    }
+
+    .employee-detail-avatar {
+
+        width: 40px;
+        height: 40px;
+
+        font-size: 14px;
+
+    }
+
+    .employee-profile-heading h2 {
+
+        font-size: 18px;
+
+    }
+
+    .dialog-header {
+
+        gap: 10px;
+
+        padding: 16px;
+
+    }
+
+}
+
+
+/* =========================================================
+   79. KEYBOARD ACCESSIBILITY
+   ========================================================= */
+
+.filter-input:focus-visible,
+.filter-select:focus-visible,
+.filter-tab:focus-visible,
+.view-profile-button:focus-visible,
+.employee-name-button:focus-visible,
+.dialog-close:focus-visible {
+
+    outline: 2px solid var(--accent-light);
+
+    outline-offset: 3px;
+
+}
+
+
+/* =========================================================
+   80. REDUCED MOTION ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .dashboard-view,
+    .employee-dialog,
+    .dashboard-message {
+
+        animation: none !important;
+
+        transition: none !important;
+
+    }
+
+}
+
+
+/* =========================================================
+   END OF UNCUT GEMS
+   PREMIUM MANAGEMENT EDITION v3.3
+   ========================================================= */
