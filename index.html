@@ -1,30 +1,565 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Employee Spin Wheel</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#0A1221"
+    >
+
+    <title>UNCUT GEMS | Employee Rewards</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
 </head>
+
 <body>
-  <main>
-    <h1>Spin to Win!</h1>
-    <p>Enter your name and give the wheel a spin.</p>
-    <form id="spin-form">
-      <label for="employee">Employee name</label>
-      <input id="employee" required maxlength="100" placeholder="Enter your name">
-      <div class="wheel-wrap">
-        <div class="pointer" aria-hidden="true"></div>
-        <canvas id="wheel" width="600" height="600" aria-label="Prize wheel"></canvas>
-      </div>
-      <button id="spin-button" type="submit">Spin the wheel</button>
-    </form>
-    <h2 id="result" role="status" aria-live="polite"></h2>
-    <section>
-      <h2>Spin history</h2>
-      <div class="table-wrap"><table><thead><tr><th>Name</th><th>Result</th><th>Date</th></tr></thead><tbody id="history"></tbody></table></div>
-    </section>
-  </main>
+
+    <!-- ==========================================
+         PREMIUM CELEBRATION LAYER
+         ========================================== -->
+
+    <canvas
+        id="confetti-canvas"
+        class="confetti-canvas"
+        aria-hidden="true"
+        hidden
+    ></canvas>
+
+
+    <!-- AMBIENT SAPPHIRE LIGHTING -->
+
+    <div
+        class="ambient-lighting"
+        aria-hidden="true"
+    >
+
+        <div class="ambient-orb ambient-orb-one"></div>
+
+        <div class="ambient-orb ambient-orb-two"></div>
+
+        <div class="ambient-orb ambient-orb-three"></div>
+
+    </div>
+
+
+    <main>
+
+        <!-- ==========================================
+             UNCUT GEMS HEADER
+             ========================================== -->
+
+        <header>
+
+            <div class="brand">
+
+                <h1>💎 UNCUT GEMS</h1>
+
+                <span class="eyebrow">
+                    Employee Rewards
+                </span>
+
+            </div>
+
+            <div class="header-actions">
+
+                <span class="eyebrow club">
+                    Rewards Club
+                </span>
+
+
+                <!-- PREMIUM SOUND CONTROL -->
+
+                <button
+                    id="sound-toggle"
+                    class="sound-toggle"
+                    type="button"
+                    aria-label="Enable sound effects"
+                    aria-pressed="false"
+                    title="Enable sound effects"
+                    disabled
+                >
+
+                    <!-- SOUND ENABLED ICON -->
+
+                    <svg
+                        id="sound-on-icon"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="18"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        hidden
+                    >
+
+                        <path
+                            d="M11 5L6 9H3v6h3l5 4V5z"
+                        />
+
+                        <path
+                            d="M15.5 8.5a5 5 0 0 1 0 7"
+                        />
+
+                        <path
+                            d="M19 5a10 10 0 0 1 0 14"
+                        />
+
+                    </svg>
+
+
+                    <!-- SOUND DISABLED ICON -->
+
+                    <svg
+                        id="sound-off-icon"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="18"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+
+                        <path
+                            d="M11 5L6 9H3v6h3l5 4V5z"
+                        />
+
+                        <path d="M16 9l6 6"/>
+
+                        <path d="M22 9l-6 6"/>
+
+                    </svg>
+
+                    <span id="sound-label">
+                        Sound Off
+                    </span>
+
+                </button>
+
+
+                <!-- PRIVATE ADMINISTRATOR ACCESS -->
+
+                <a
+                    href="admin.html"
+                    class="admin-login"
+                    aria-label="Administrator login"
+                >
+
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+
+                        <rect
+                            x="3"
+                            y="11"
+                            width="18"
+                            height="11"
+                            rx="2"
+                        />
+
+                        <path
+                            d="M7 11V7a5 5 0 0 1 10 0v4"
+                        />
+
+                    </svg>
+
+                    <span>Admin Login</span>
+
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <!-- ==========================================
+             EMPLOYEE REWARDS EXPERIENCE
+             ========================================== -->
+
+        <form id="spin-form" class="layout">
+
+
+            <!-- ======================================
+                 PREMIUM GEMSTONE WHEEL
+                 ====================================== -->
+
+            <div class="wheelbox">
+
+                <div
+                    id="wheel-stage"
+                    class="wheel-wrap"
+                >
+
+                    <!-- AMBIENT WHEEL HALO -->
+
+                    <div
+                        id="wheel-halo"
+                        class="wheel-halo"
+                        aria-hidden="true"
+                    ></div>
+
+
+                    <!-- ILLUMINATED OUTER RING -->
+
+                    <div
+                        id="wheel-light-ring"
+                        class="wheel-light-ring"
+                        aria-hidden="true"
+                    ></div>
+
+
+                    <!-- METALLIC POINTER -->
+
+                    <div
+                        class="pointer"
+                        aria-hidden="true"
+                    ></div>
+
+
+                    <!-- ORIGINAL PRIZE WHEEL -->
+
+                    <canvas
+                        id="wheel"
+                        width="800"
+                        height="800"
+                        aria-label="Eight-segment prize wheel"
+                    ></canvas>
+
+
+                    <!-- WINNING SEGMENT ILLUMINATION -->
+
+                    <canvas
+                        id="wheel-effects"
+                        class="wheel-effects"
+                        width="800"
+                        height="800"
+                        aria-hidden="true"
+                        hidden
+                    ></canvas>
+
+
+                    <!-- DIAMOND CENTERPIECE SHIMMER -->
+
+                    <div
+                        id="diamond-shimmer"
+                        class="diamond-shimmer"
+                        aria-hidden="true"
+                    >
+
+                        <span class="diamond-sparkle sparkle-one">
+                            ✦
+                        </span>
+
+                        <span class="diamond-sparkle sparkle-two">
+                            ✧
+                        </span>
+
+                        <span class="diamond-sparkle sparkle-three">
+                            ✦
+                        </span>
+
+                        <span class="diamond-sparkle sparkle-four">
+                            ✧
+                        </span>
+
+                    </div>
+
+
+                    <!-- PREMIUM ORBITING SPARKLES -->
+
+                    <div
+                        class="wheel-sparkles"
+                        aria-hidden="true"
+                    >
+
+                        <span class="wheel-sparkle orbit-one">
+                            ✦
+                        </span>
+
+                        <span class="wheel-sparkle orbit-two">
+                            ✧
+                        </span>
+
+                        <span class="wheel-sparkle orbit-three">
+                            ✦
+                        </span>
+
+                        <span class="wheel-sparkle orbit-four">
+                            ✧
+                        </span>
+
+                        <span class="wheel-sparkle orbit-five">
+                            ✦
+                        </span>
+
+                        <span class="wheel-sparkle orbit-six">
+                            ✧
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- WHEEL EXPERIENCE STATUS -->
+
+                <div
+                    id="wheel-status"
+                    class="wheel-status"
+                    aria-hidden="true"
+                    hidden
+                >
+
+                    <span class="wheel-status-dot"></span>
+
+                    <span id="wheel-status-text">
+                        Ready to shine
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- ======================================
+                 EMPLOYEE ENTRY PANEL
+                 ====================================== -->
+
+            <div
+                id="reward-panel"
+                class="panel"
+            >
+
+                <!-- PREMIUM PANEL ACCENT -->
+
+                <div
+                    class="panel-shine"
+                    aria-hidden="true"
+                ></div>
+
+
+                <span class="eyebrow">
+                    Your Chance to Shine
+                </span>
+
+                <h2>Spin to win.</h2>
+
+                <p>
+                    Great work deserves great rewards.
+                    Give the wheel a spin and discover
+                    your next reward.
+                </p>
+
+
+                <!-- EMPLOYEE NAME -->
+
+                <label for="employee">
+                    Employee name
+                </label>
+
+                <input
+                    type="text"
+                    id="employee"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    maxlength="100"
+                    required
+                >
+
+
+                <!-- PREMIUM SPIN BUTTON -->
+
+                <button
+                    id="spin-button"
+                    type="submit"
+                >
+                    ✦ &nbsp; SPIN THE WHEEL
+                </button>
+
+
+                <!-- ==================================
+                     CINEMATIC REWARD REVEAL
+                     ================================== -->
+
+                <div
+                    id="reward-reveal"
+                    class="reward-reveal"
+                    aria-hidden="true"
+                    hidden
+                >
+
+                    <div
+                        class="reveal-glow"
+                    ></div>
+
+                    <div class="reveal-decoration">
+
+                        <span>✧</span>
+
+                        <span>✦</span>
+
+                        <span>✧</span>
+
+                    </div>
+
+
+                    <!-- REWARD ICON -->
+
+                    <div
+                        id="reward-icon"
+                        class="reward-icon"
+                    >
+                        💎
+                    </div>
+
+
+                    <!-- CELEBRATION HEADING -->
+
+                    <span
+                        id="reward-kicker"
+                        class="reward-kicker"
+                    >
+                        Congratulations!
+                    </span>
+
+
+                    <!-- AWARDED PRIZE -->
+
+                    <div
+                        id="reward-title"
+                        class="reward-title"
+                    ></div>
+
+
+                    <!-- REWARD DESCRIPTION -->
+
+                    <p
+                        id="reward-subtitle"
+                        class="reward-subtitle"
+                    ></p>
+
+
+                    <!-- REWARD CONFIRMATION -->
+
+                    <div
+                        id="reward-confirmation"
+                        class="reward-confirmation"
+                        hidden
+                    >
+
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="16"
+                            height="16"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+
+                            <circle
+                                cx="12"
+                                cy="12"
+                                r="10"
+                            />
+
+                            <path d="M8 12l3 3 5-6"/>
+
+                        </svg>
+
+                        <span>
+                            Reward successfully recorded
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ORIGINAL ACCESSIBLE REWARD RESULT -->
+
+                <p
+                    id="result"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+
+                <!-- FINISH AND RESET -->
+
+                <button
+                    id="reset"
+                    type="button"
+                    hidden
+                >
+                    Finish &amp; Reset
+                </button>
+
+
+                <!-- SPIN INSTRUCTIONS -->
+
+                <p id="hint" class="hint">
+
+                    One spin per entry.
+                    Win a bonus for one extra chance.
+
+                </p>
+
+            </div>
+
+        </form>
+
+
+        <!-- ==========================================
+             PREMIUM FOOTER
+             ========================================== -->
+
+        <footer>
+
+            <span class="footer-decoration" aria-hidden="true">
+                ✦
+            </span>
+
+            UNCUT GEMS · EMPLOYEE REWARDS
+
+            <span class="footer-decoration" aria-hidden="true">
+                ✦
+            </span>
+
+        </footer>
+
+    </main>
+
 </body>
+
 </html>
